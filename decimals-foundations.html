@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Decimals | π+</title>
+<meta name="description" content="Decimals worksheet for NZ numeracy: two solved examples with audio, then 15 self-marking questions with hints. Free and no sign-up.">
+<link rel="icon" href="favicon-circle.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#151416;--panel:#1E1D20;--line:#3A383D;--gold:#D9A94D;--silver:#C7CCD1;--text:#F3F1EC;--muted:#B4B0A8;--ok:#7CCB92;--no:#F0A08A}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+a{color:var(--gold)}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;padding-top:12px;padding-bottom:12px}
+header img{height:56px;width:56px;display:block}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+nav a{color:var(--silver);text-decoration:none;padding:6px 0}
+nav a:hover{color:var(--gold)}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.2;text-wrap:balance}
+h1{font-size:clamp(30px,6vw,42px);margin:28px 0 10px}
+h2{color:var(--gold);font-size:24px;margin:0 0 12px}
+.lede{color:var(--muted);margin:0 0 24px;max-width:62ch}
+.notes{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:20px;margin-bottom:28px}
+.notes ul{margin:0;padding-left:20px}
+.notes li{margin:6px 0}
+.q{border-top:1px solid var(--line);padding:26px 0}
+.q .skill{color:var(--silver);font-size:14px}
+.q p{margin:6px 0 14px;max-width:62ch}
+.q svg{display:block;width:100%;max-width:360px;height:auto;margin:0 0 16px}
+svg .s{fill:rgba(217,169,77,.2);stroke:var(--gold);stroke-width:2.5;stroke-linejoin:round}
+svg .cut{fill:var(--bg);stroke:var(--gold);stroke-width:2.5}
+svg .d{fill:none;stroke:var(--silver);stroke-width:1.5;stroke-dasharray:5 4}
+svg .dot{fill:var(--silver)}
+svg text{fill:var(--text);font:500 15px "IBM Plex Sans",system-ui,sans-serif}
+form{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+input{background:#0F0E10;color:var(--text);border:1px solid #77737C;border-radius:6px;font:inherit;padding:10px 12px;width:150px}
+button{background:var(--gold);color:#1A1408;border:0;border-radius:6px;font:600 16px "IBM Plex Sans",system-ui,sans-serif;padding:12px 20px;cursor:pointer}
+button.alt{background:none;color:var(--gold);border:1px solid var(--gold)}
+:focus-visible{outline:3px solid var(--silver);outline-offset:2px}
+.fb{margin-top:14px}
+.fb:empty{display:none}
+.fb b.ok{color:var(--ok)}.fb b.no{color:var(--no)}
+.fb ol{margin:8px 0 0;padding-left:22px}
+.fb li{margin:4px 0}
+.sum{background:var(--panel);border:1px solid var(--gold);border-radius:8px;padding:20px;margin:10px 0 40px}
+.sum table{border-collapse:collapse;width:100%}
+.sum td,.sum th{text-align:left;padding:8px 12px 8px 0;border-bottom:1px solid var(--line);font-weight:400}
+.sum td{font-variant-numeric:tabular-nums;white-space:nowrap}
+.more{margin:0 0 40px}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:15px;padding:20px 0 32px}
+:root{color-scheme:dark}
+.set{margin:36px 0 0}
+.set>h2{font-size:28px;margin:0 0 2px}
+.set>p{color:var(--muted);margin:0 0 18px}
+.q h3{font:600 19px/1.3 "IBM Plex Sans",system-ui,sans-serif;color:var(--gold);margin:0}
+.given{list-style:none;margin:0 0 16px;padding:12px 16px;border-left:3px solid var(--gold);background:var(--panel);max-width:62ch}
+.given li{margin:3px 0}
+.opts{border:0;margin:0 0 16px;padding:0;display:grid;gap:8px;max-width:520px}
+.opts label{display:flex;gap:12px;align-items:center;border:1px solid #77737C;border-radius:6px;padding:11px 14px;cursor:pointer}
+.opts label:has(:checked){border-color:var(--gold);background:rgba(217,169,77,.12)}
+.opts input{width:20px;height:20px;padding:0;margin:0;accent-color:var(--gold);flex:none}
+.tiles{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 12px}
+.tiles button{background:none;border:1px solid var(--gold);color:var(--text);min-width:76px}
+.tiles button:disabled{opacity:.4;cursor:default}
+.picked{min-height:28px;margin:0 0 14px!important;color:var(--silver)}
+.hint{margin:14px 0 0;color:var(--silver)}
+.hint p{margin:0 0 6px}
+.setsum{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:18px 20px;margin:0 0 12px}
+.setsum p{margin:0 0 12px}.setsum p:last-child{margin:0}
+.links{display:flex;flex-wrap:wrap;gap:10px 22px;margin:0 0 24px}
+
+.num{display:block;font-size:34px;font-weight:600;letter-spacing:.04em;margin-top:6px}.num u{text-decoration-color:var(--gold);text-decoration-thickness:4px;text-underline-offset:7px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.wide{max-width:1280px;margin:0 auto;padding:0 24px}
+header .wide{display:flex;align-items:center;gap:16px;padding-top:10px;padding-bottom:10px}
+header a.back{color:var(--silver);text-decoration:none}
+.page{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:48px;align-items:start}
+.vid{position:sticky;top:20px;margin-top:32px;grid-column:2;grid-row:1}
+.page main{grid-column:1;grid-row:1}
+.vid .box{position:relative;aspect-ratio:16/9;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#0F0E10}
+.vid img,.vid iframe{width:100%;height:100%;display:block;border:0;object-fit:cover}
+.vid button.go{position:absolute;inset:0;width:100%;height:100%;padding:0;background:none;border-radius:10px}
+.vid button.go::after{content:"";position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:var(--gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 5v14l11-7z' fill='%231A1408'/%3E%3C/svg%3E") 54% 50%/34px no-repeat}
+.vid p{margin:10px 0 0;color:var(--muted);font-size:15px}
+.vid b{color:var(--text)}
+.ex{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:22px;margin:0 0 20px}
+.ex h3{margin:0;font:600 16px/1.3 "IBM Plex Sans",system-ui,sans-serif;color:var(--gold)}
+.ex .ask{font-size:21px;font-weight:600;margin:4px 0 16px}
+.pv{display:flex;gap:8px;margin:0 0 18px;max-width:560px}
+.pv div{flex:1;text-align:center;min-width:0}
+.pv span{display:flex;align-items:flex-end;justify-content:center;font-size:14px;line-height:1.2;min-height:38px;color:var(--c);visibility:hidden;padding-bottom:4px}
+.pv.named span{visibility:visible}
+.pv b{display:block;border:2px solid var(--line);border-radius:8px;font:600 clamp(28px,7vw,44px)/1.5 "IBM Plex Sans",system-ui,sans-serif}
+.pv.named b{border-color:var(--c)}
+.pv.found .hit b{background:color-mix(in srgb,var(--c) 28%,transparent);box-shadow:0 0 0 2px var(--c)}
+.pv .pt{flex:none;width:18px}.pv .pt b,.pv.named .pt b{border-color:transparent}
+.pv i,.ln i{font-style:normal;color:var(--gold)}
+.ln{font-size:clamp(23px,6.6vw,34px);font-weight:600;line-height:1.55;margin:0 0 16px;white-space:nowrap}
+.ln small{font-size:15px;font-weight:400;color:var(--muted)}
+.ex ol{list-style:none;margin:0;padding:0}
+.ex li{display:flex;gap:14px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line)}
+.ex li[hidden]{display:none}
+.ex li.on{color:var(--gold)}
+.ex li span{padding-top:7px}
+.say{flex:none;width:42px;height:42px;border-radius:50%;padding:0;background:none;border:1px solid var(--gold);display:grid;place-items:center}
+.say svg{width:20px;height:20px;fill:var(--gold);display:block;margin:0;max-width:none}
+.ex .res{font-size:21px;font-weight:600;color:var(--gold);margin:12px 0 0}
+.ex .res[hidden]{display:none}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 0}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 8px}
+a.btn{display:inline-block;border:1px solid var(--gold);border-radius:6px;padding:11px 20px;font-weight:600;font-size:16px;text-decoration:none}
+.sheet{display:none}
+.who{display:flex;flex-wrap:wrap;gap:4px 18px;margin:0 0 14px;color:var(--silver)}.who b{color:var(--gold)}
+@media (max-width:900px){
+ .wide{padding:0 18px}
+ .page{display:block}
+ .vid{position:sticky;top:0;z-index:5;margin:0 -18px;padding:8px 18px;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:12px;align-items:center}
+ .vid .box{width:112px;flex:none;border-radius:6px}
+ .vid button.go::after{width:34px;height:34px;margin:-17px 0 0 -17px;background-size:20px}
+ .vid p{margin:0;font-size:14px;line-height:1.35}
+ .vid.play{display:block}.vid.play .box{width:100%}.vid.play p{margin-top:6px}
+ .pv{gap:5px}.pv span{font-size:11.5px;letter-spacing:-.01em}
+ .set,#ex,#set0{scroll-margin-top:90px}
+}
+@media print{
+ :root{color-scheme:light}
+ body{background:#fff;color:#000;font-size:12pt}
+ body>*{display:none!important}
+ body>.sheet{display:block!important}
+ .sheet h1{font-size:20pt;margin:0 0 2pt;color:#000}
+ .sheet h2{font-size:14pt;color:#000;margin:14pt 0 6pt;break-after:avoid}
+ .sheet .nm{margin:0 0 6pt}
+ .sheet .pq{break-inside:avoid;margin:0 0 8pt;padding:0 0 34pt;border-bottom:1px solid #bbb}
+ .sheet .pq p{margin:0 0 4pt}
+ .sheet .num{font-size:20pt;margin:2pt 0 4pt 16pt}.sheet .num u{text-decoration-color:#000;text-decoration-thickness:2pt;text-underline-offset:4pt}
+ .sheet .key{break-before:page}
+ .sheet .key li{margin:0 0 4pt}
+ @page{size:A4;margin:16mm}
+}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<header><div class="wide"><a href="index.html"><img src="logo-header-circle.png" alt="π+ home"></a><a class="back" href="junior-maths.html">Junior Maths</a></div></header>
+<div class="wide page">
+<aside class="vid" id="vid" aria-label="Lesson video"><div class="box"><img src="decimals-video.jpg" alt="Who jumped further, 4.5 metres or 4.35 metres?" width="640" height="360"><button type="button" class="go" aria-label="Play the video"></button></div><p><b>Stuck?</b> Watch the video again. Your answers stay on the page.</p></aside>
+<main>
+<h1>Decimals</h1>
+<p class="who"><b>Foundations: get ready for Year 9</b></p>
+<p class="lede">Get your pen, book and calculator. Go through two solved examples, then try 15 questions that mark themselves.</p>
+<div class="tools"><button type="button" class="alt" id="print">Print or save as PDF</button><a class="btn" href="decimals-foundations-practice.pdf">Extra practice: 20 questions (PDF)</a><a class="btn" href="decimals-foundations-practice-answers.pdf">Extra practice answers (PDF)</a></div>
+<section class="set" id="ex"><h2>Solved examples</h2><p>Take one step at a time. You can listen, or read along if you have no sound.</p><div id="exs"></div></section>
+<div id="sets"></div>
+<section class="sum" aria-live="polite" style="margin-top:36px"><h2>Your score</h2><div id="sum"></div></section>
+</main>
+</div>
+<footer><div class="wide">π+ free NZ maths resources. Your answers stay on this page and are not saved or sent anywhere. <a href="privacy.html">Privacy</a> · <a href="mailto:piplusnz@gmail.com">piplusnz@gmail.com</a></div></footer>
+<div class="sheet" id="sheet"></div>
+<script src="videos.js"></script>
+<script>
+const VIDEO_ID=VIDEOS['decimals']||'';   // YouTube ids are in videos.js
+const SETS=[{"name": "Beginner", "blurb": "Tenths and hundredths. Question 1 is started for you.", "qs": [{"type": "num", "text": "A puppy weighs 5.7 kilograms. What is the 7 worth?", "ans": 0.7, "steps": ["The 5 is in the ones place.", "The 7 is just after the point, so it is in the tenths place.", "7 tenths = 0.7"], "final": "7 tenths = 0.7 kilograms", "traps": [[7, "That would be 7 whole kilograms. The 7 is after the point."], [0.07, "That is one place too small. The first place after the point is tenths."], [5.7, "That is the whole weight. What is only the 7 worth?"], [70, "The 7 is after the point, so it is worth less than 1."]], "hints": ["The first place after the point is called tenths.", "How do you write 7 tenths as a decimal?"], "pre": "", "unit": "", "units": [], "skill": "What a digit is worth", "given": ["The 5 is in the ones place.", "The 7 is in the tenths place.", "So the 7 is worth 7 tenths = ?"]}, {"type": "num", "text": "What is the underlined digit worth?<span class=\"num\">3.<u>6</u>2<span class=\"sr\">, the 6 is underlined</span></span>", "ans": 0.6, "steps": ["Name the places: 3 ones, 6 tenths, 2 hundredths.", "6 tenths = 0.6"], "final": "6 tenths = 0.6", "traps": [[6, "That would be 6 ones. The 6 is after the point."], [0.06, "That is one place too small. The first place after the point is tenths."], [0.62, "Only count the 6, not the 2 after it."], [60, "The 6 is after the point, so it is worth less than 1."]], "hints": ["Name the places after the point: tenths, hundredths.", "The 6 is in the tenths place."], "pre": "", "unit": "", "units": [], "skill": "What a digit is worth"}, {"type": "choice", "text": "Which digit is in the hundredths place in 4.915?", "options": ["4", "9", "1", "5"], "ans": 2, "why": ["The 4 is in the ones place.", "The 9 is in the tenths place.", "", "The 5 is in the thousandths place."], "steps": ["After the point, the places are tenths, hundredths, thousandths.", "9 tenths, 1 hundredth, 5 thousandths."], "final": "The 1 is in the hundredths place.", "hints": [], "skill": "What a digit is worth"}, {"type": "num", "text": "Write 3 ones and 8 tenths as a decimal.", "ans": 3.8, "steps": ["The ones go before the point: 3", "The tenths go straight after the point: 8", "That makes 3.8"], "final": "3 ones and 8 tenths = 3.8", "traps": [[38, "That is thirty-eight. Where does the decimal point go?"], [3.08, "That is 8 hundredths. Tenths go straight after the point."], [0.38, "The 3 is ones, so it goes before the point."], [11, "That adds 3 and 8. Put each digit in its place instead."], [8.3, "The 3 is ones and the 8 is tenths."]], "hints": [], "pre": "", "unit": "", "units": [], "skill": "Writing decimals"}, {"type": "choice", "text": "Which bag is heavier?", "options": ["Bag A: 0.9 kg", "Bag B: 0.35 kg", "They weigh the same"], "ans": 0, "why": ["", "35 is bigger than 9, but look at the tenths first: 9 tenths and only 3 tenths.", "Fill the gap: 0.90 and 0.35 are not the same."], "steps": ["Fill the gap with a zero: 0.90 and 0.35", "90 hundredths is more than 35 hundredths."], "final": "0.90 is more than 0.35, so Bag A is heavier.", "hints": [], "skill": "Comparing decimals"}]}, {"name": "Developing", "blurb": "Times ten, divide by ten, and a mistake to explain.", "qs": [{"type": "num", "text": "A runner finishes in 12.48 seconds. What is the 8 worth?", "ans": 0.08, "steps": ["After the point: 4 tenths, 8 hundredths.", "8 hundredths = 0.08"], "final": "8 hundredths = 0.08 seconds", "traps": [[8, "That would be 8 whole seconds. The 8 is after the point."], [0.8, "That is one place too big. The 8 is second after the point."], [0.008, "That is one place too small. The 8 is second after the point."], [0.48, "Only count the 8, not the 4 before it."]], "hints": ["Name the places after the point: tenths, then?", "The 8 is in the hundredths place."], "pre": "", "unit": "", "units": [], "skill": "What a digit is worth"}, {"type": "num", "text": "A muffin costs $2.40. How much do 10 muffins cost?", "ans": 24, "steps": ["When you multiply by 10, every digit moves one place to the left.", "2.40 becomes 24.00"], "final": "$2.40 × 10 = $24", "traps": [[2.4, "That is the price of one. Adding a zero on the end doesn’t change a decimal."], [240, "That is for 100 muffins. For 10, the digits move one place."], [20.4, "Move every digit, not just the 2."], [12.4, "That adds 10. You need to multiply by 10."], [0.24, "That is dividing by 10. Ten muffins cost more than one."]], "hints": ["When you multiply by 10, every digit moves one place to the left.", "The 2 ones become 2 tens. What do the 4 tenths become?"], "pre": "$", "unit": "", "units": [], "skill": "Multiplying and dividing by 10, 100 and 1,000"}, {"type": "num", "text": "A 36 litre drum of water fills 10 buckets equally. How many litres are in each bucket?", "ans": 3.6, "steps": ["When you divide by 10, every digit moves one place to the right.", "36 becomes 3.6"], "final": "36 ÷ 10 = 3.6 litres", "traps": [[360, "That is multiplying by 10. Each bucket holds less than the drum."], [0.36, "That is dividing by 100. For 10, the digits move one place."], [26, "That takes away 10. You need to divide by 10."], [3, "Close. The 6 ones become 6 tenths."]], "hints": [], "pre": "", "unit": "", "units": [], "skill": "Multiplying and dividing by 10, 100 and 1,000"}, {"type": "choice", "text": "Spot the mistake. Tavita says 0.25 is bigger than 0.4, because 25 is bigger than 4. Which of these is true?", "options": ["Tavita is right.", "0.4 is bigger, because it has 4 tenths and 0.25 has only 2 tenths.", "They are the same size."], "ans": 1, "why": ["Look at the tenths first: 2 tenths and 4 tenths.", "", "Fill the gap: 0.25 and 0.40 are not the same."], "steps": ["Fill the gap with a zero: 0.40 and 0.25", "4 tenths is more than 2 tenths, so 0.4 is bigger."], "final": "0.40 is more than 0.25.", "hints": [], "skill": "Comparing decimals"}, {"type": "num", "text": "Write 6 ones and 5 hundredths as a decimal.", "ans": 6.05, "steps": ["The 6 goes before the point.", "There are no tenths, so write a zero there.", "The 5 goes in the hundredths place."], "final": "6 ones, 0 tenths and 5 hundredths = 6.05", "traps": [[6.5, "That is 5 tenths. Which place comes after tenths?"], [65, "That is sixty-five. Where does the decimal point go?"], [6.005, "That is 5 thousandths. One zero too many."], [0.65, "The 6 is ones, so it goes before the point."]], "hints": [], "pre": "", "unit": "", "units": [], "skill": "Writing decimals"}]}, {"name": "Pro", "blurb": "Thousandths and puzzles. Use your calculator to check your answers.", "qs": [{"type": "num", "text": "What is the underlined digit worth?<span class=\"num\">7.20<u>4</u><span class=\"sr\">, the 4 is underlined</span></span>", "ans": 0.004, "steps": ["After the point: 2 tenths, 0 hundredths, 4 thousandths.", "4 thousandths = 0.004"], "final": "4 thousandths = 0.004", "traps": [[4, "That would be 4 ones. The 4 is after the point."], [0.04, "That is one place too big. The 4 is third after the point."], [0.4, "That is two places too big. The 4 is third after the point."], [0.204, "Only count the 4."], [0.0004, "That is one place too small. The 4 is third after the point."]], "hints": ["Name the places after the point: tenths, hundredths, then?", "The 4 is in the thousandths place. How many places after the point is that?"], "pre": "", "unit": "", "units": [], "skill": "What a digit is worth"}, {"type": "num", "text": "100 paper clips weigh 52 grams. How many grams does one paper clip weigh?", "ans": 0.52, "steps": ["Divide 52 by 100, so the digits move two places to the right.", "52 becomes 0.52"], "final": "52 ÷ 100 = 0.52 grams", "traps": [[5.2, "That is dividing by 10. For 100, the digits move two places."], [0.052, "That is dividing by 1,000. For 100, the digits move two places."], [5200, "That is multiplying by 100. One clip weighs less than 100 clips."], [520, "That is multiplying by 10. One clip weighs less than 100 clips."]], "hints": ["One clip weighs less than 100 clips, so divide.", "When you divide by 100, the digits move two places to the right."], "pre": "", "unit": "", "units": [], "skill": "Multiplying and dividing by 10, 100 and 1,000"}, {"type": "num", "text": "One litre of petrol costs $2.785. How much do 100 litres cost?", "ans": 278.5, "steps": ["Multiply by 100, so the digits move two places to the left.", "2.785 becomes 278.5"], "final": "$2.785 × 100 = $278.50", "traps": [[27.85, "That is for 10 litres. For 100, the digits move two places."], [2785, "That is for 1,000 litres. For 100, the digits move two places."], [2.785, "That is the price of one litre."], [0.02785, "That is dividing by 100. 100 litres cost more than one."]], "hints": [], "pre": "$", "unit": "", "units": [], "skill": "Multiplying and dividing by 10, 100 and 1,000"}, {"type": "order", "text": "Put these decimals in order, smallest first.", "tiles": ["1.3", "1.09", "1.25", "1.205", "0.98"], "ans": ["0.98", "1.09", "1.205", "1.25", "1.3"], "msg": "Fill the gaps with zeros so they all have three places, then compare from the left.", "steps": ["Fill the gaps: 1.300, 1.090, 1.250, 1.205, 0.980", "0.980 has no ones, so it is the smallest.", "Compare the tenths: 1.090 has 0, then 1.205 and 1.250 have 2, and 1.300 has 3.", "Compare the hundredths of 1.205 and 1.250: 0 is less than 5."], "final": "Fill the gaps, then compare from the left.", "hints": [], "skill": "Comparing decimals"}, {"type": "num", "text": "One swimmer finishes in 31.4 seconds. Another finishes in 31.08 seconds. How many seconds faster is the second swimmer?", "ans": 0.32, "steps": ["Fill the gap: 31.4 is 31.40", "31.40 − 31.08 = 0.32"], "final": "31.40 − 31.08 = 0.32 seconds", "traps": [[0.04, "31.4 is the same as 31.40, not 31.04."], [-0.32, "The size is right. Give the answer as a positive number."], [3.2, "Check the point: both times have 31 whole seconds."], [0.4, "You need to take away the 0.08 too."], [31.08, "That is the second swimmer’s time. How much faster is it than 31.4?"]], "hints": [], "pre": "", "unit": "", "units": [], "skill": "Comparing decimals"}]}];
+const EXAMPLES=[{"title": "Example 1", "q": "A pumpkin weighs 2.648 kilograms. What is the 4 worth?", "steps": ["Name the places after the point: tenths, hundredths, thousandths.", "Find the 4. It’s in the hundredths place.", "4 hundredths is 0.04. So the 4 is worth 0.04 kilograms."], "frames": ["<div class=\"pv\"><div class=\"\" style=\"--c:#79C4EE\"><span>Ones</span><b>2</b></div><div class=\"pt\"><span></span><b>.</b></div><div class=\"\" style=\"--c:#E2B04E\"><span>Tenths</span><b>6</b></div><div class=\"\" style=\"--c:#EF8A6E\"><span>Hundredths</span><b>4</b></div><div class=\"\" style=\"--c:#B79AF0\"><span>Thousandths</span><b>8</b></div></div>", "<div class=\"pv named\"><div class=\"\" style=\"--c:#79C4EE\"><span>Ones</span><b>2</b></div><div class=\"pt\"><span></span><b>.</b></div><div class=\"\" style=\"--c:#E2B04E\"><span>Tenths</span><b>6</b></div><div class=\"\" style=\"--c:#EF8A6E\"><span>Hundredths</span><b>4</b></div><div class=\"\" style=\"--c:#B79AF0\"><span>Thousandths</span><b>8</b></div></div>", "<div class=\"pv named found\"><div class=\"\" style=\"--c:#79C4EE\"><span>Ones</span><b>2</b></div><div class=\"pt\"><span></span><b>.</b></div><div class=\"\" style=\"--c:#E2B04E\"><span>Tenths</span><b>6</b></div><div class=\"hit\" style=\"--c:#EF8A6E\"><span>Hundredths</span><b>4</b></div><div class=\"\" style=\"--c:#B79AF0\"><span>Thousandths</span><b>8</b></div></div>", "<div class=\"pv named found\"><div class=\"\" style=\"--c:#79C4EE\"><span>Ones</span><b>2</b></div><div class=\"pt\"><span></span><b>.</b></div><div class=\"\" style=\"--c:#E2B04E\"><span>Tenths</span><b>6</b></div><div class=\"hit\" style=\"--c:#EF8A6E\"><span>Hundredths</span><b>4</b></div><div class=\"\" style=\"--c:#B79AF0\"><span>Thousandths</span><b>8</b></div></div>"], "res": "4 hundredths = 0.04 kilograms"}, {"title": "Example 2", "q": "Three snails crawl 0.6, 0.52 and 0.506 metres. Put them in order, shortest first.", "steps": ["Fill the gaps with zeros, so they all have three places after the point.", "Compare the tenths: 6, 5 and 5. So 0.600 is the longest.", "The other two both have 5 tenths, so compare the hundredths. Zero is less than two, so 0.506 is the shortest."], "frames": ["<div class=\"ln\">0.6<br>0.52<br>0.506</div>", "<div class=\"ln\">0.6<i>00</i><br>0.52<i>0</i><br>0.506</div>", "<div class=\"ln\">0.<i>6</i>00 &nbsp;<small>longest</small><br>0.<i>5</i>20<br>0.<i>5</i>06</div>", "<div class=\"ln\">0.5<i>0</i>6 &nbsp;<small>shortest</small><br>0.5<i>2</i>0<br>0.600 &nbsp;<small>longest</small></div>"], "res": "0.506, 0.52, 0.6"}];
+// Reads "44", "0.42 g", "1,200", "900 000", "$6", "3/5". Returns {n, unit} or null.
+function parse(s){
+  s=s.trim().toLowerCase().replace(/−/g,'-').replace(/(\d)[, ](?=\d{3}(\D|$))/g,'$1').replace(/^[$=]\s*/,'');
+  const m=s.match(/^(-?\d*\.?\d+|-?\d+\.)(?:\s*\/\s*(\d+\.?\d*))?\s*(.*)$/);
+  if(!m) return null;
+  const n=m[2]?parseFloat(m[1])/parseFloat(m[2]):parseFloat(m[1]);
+  return isFinite(n)?{n,unit:m[3].replace(/[\s.]/g,'')}:null;
+}
+const near=(a,b)=>Math.abs(a-b)<=1e-9*Math.max(1,Math.abs(b));
+const first={};   // question number -> right on the first try?
+const all=SETS.flatMap(s=>s.qs), root=document.getElementById('sets');
+const steps=q=>'<ol>'+q.steps.map(s=>`<li>${s}</li>`).join('')+'</ol>';
+function advice(right,k){
+  const next=SETS[k+1];
+  if(right===5) return next?`All 5 right first time. You are ready for ${next.name}.`:'All 5 right first time. You have finished the hardest set.';
+  if(right>=3) return next?`Good work. Read the working for the ones you missed, then try ${next.name}.`:'Good work. Read the working for the ones you missed.';
+  return 'Go back to the solved examples, read the working for each question, then try this set again.';
+}
+function summary(){
+  const done=Object.keys(first).length,right=Object.values(first).filter(Boolean).length,el=document.getElementById('sum');
+  if(!done){el.innerHTML='<p>Answer a question and your score appears here.</p>';return}
+  let h=`<p>${right} right first time out of ${done} answered. There are ${all.length} questions.</p><table>`;
+  SETS.forEach((s,k)=>{const ids=s.qs.map((_,j)=>k*5+j).filter(i=>i in first);h+=`<tr><th scope="row">${s.name}</th><td>${ids.length?ids.filter(i=>first[i]).length+' of '+ids.length+' right':'Not started'}</td></tr>`});
+  h+='</table>';
+  if(done===all.length){
+    const weak=[...new Set(all.filter((q,i)=>!first[i]).map(q=>q.skill.toLowerCase()))];
+    h+='<p>'+(weak.length?'Work on next: '+weak.join(', ')+'.':'You got every question right first time.')+'</p>';
+  }
+  el.innerHTML=h;
+}
+function setSummary(k){
+  const ids=SETS[k].qs.map((_,j)=>k*5+j),box=document.getElementById('ss'+k);
+  if(!ids.every(i=>i in first)){box.hidden=true;return}
+  const right=ids.filter(i=>first[i]).length;
+  box.innerHTML=`<p><b>${SETS[k].name}: ${right} out of 5 right first time.</b> ${advice(right,k)}</p><p><button type="button" class="alt">Try this set again</button></p>`;
+  box.querySelector('button').onclick=()=>{ids.forEach(i=>delete first[i]);draw(k);summary();document.getElementById('set'+k).scrollIntoView()};
+  box.hidden=false;
+}
+function draw(k){
+  const s=SETS[k],sec=document.getElementById('set'+k);
+  sec.innerHTML=`<h2>${s.name}</h2><p>${s.blurb}</p>`;
+  s.qs.forEach((q,j)=>sec.append(card(q,k,k*5+j)));
+  const b=document.createElement('div');b.className='setsum';b.id='ss'+k;b.hidden=true;b.setAttribute('aria-live','polite');sec.append(b);
+}
+function card(q,k,i){
+  const el=document.createElement('section');el.className='q';
+  let ask='';
+  if(q.type==='num') ask=`${q.pre?`<span>${q.pre}</span>`:''}<input id="a${i}" aria-label="Answer to question ${i+1}" aria-describedby="p${i}" autocomplete="off">${q.unit?`<span>${q.unit}</span>`:''}`;
+  const opts=q.type==='choice'?`<fieldset class="opts" aria-labelledby="p${i}">${q.options.map((o,n)=>`<label><input type="radio" name="r${i}" value="${n}"> <span>${o}</span></label>`).join('')}</fieldset>`:'';
+  const tiles=q.type==='order'?`<div class="tiles">${q.tiles.map(t=>`<button type="button">${t}</button>`).join('')}</div><p class="picked" aria-live="polite"></p>`:'';
+  el.innerHTML=`<h3>Question ${i+1}</h3><div class="skill">${q.skill}</div><p id="p${i}">${q.text}</p>
+  ${q.given?`<ul class="given">${q.given.map(g=>`<li>${g}</li>`).join('')}</ul>`:''}
+  <form novalidate>${opts||tiles?`<div style="flex-basis:100%">${opts}${tiles}</div>`:''}${ask}<button>Check</button>${q.type==='order'?'<button type="button" class="alt clear">Start again</button>':''}${q.hints.length?'<button type="button" class="alt hintb">Hint</button>':''}<button type="button" class="alt show" hidden>Show the working</button></form><div class="hint" aria-live="polite"></div><div class="fb" aria-live="polite"></div>`;
+  const $=s=>el.querySelector(s),fb=$('.fb'),show=$('.show');
+  let tries=0,shown=0,pick=[];
+  if($('.hintb')) $('.hintb').onclick=e=>{
+    const p=document.createElement('p');p.innerHTML=`<b>Hint ${++shown}:</b> ${q.hints[shown-1]}`;$('.hint').append(p);
+    if(shown<q.hints.length) e.target.textContent='Another hint'; else e.target.hidden=true;
+  };
+  const drawPick=()=>{$('.picked').textContent=pick.length?'Your order: '+pick.join(', '):'Tap the numbers in order.'};
+  if(q.type==='order'){
+    drawPick();
+    el.querySelectorAll('.tiles button').forEach(b=>b.onclick=()=>{pick.push(b.textContent);b.disabled=true;drawPick()});
+    $('.clear').onclick=()=>{pick=[];el.querySelectorAll('.tiles button').forEach(b=>b.disabled=false);drawPick();fb.textContent=''};
+  }
+  function mark(){
+    if(q.type==='order') return pick.length<q.tiles.length?{ask:'Tap all the numbers first.'}:{ok:pick.join()===q.ans.join(),msg:q.msg};
+    if(q.type==='choice'){const c=$('input:checked');return c?{ok:+c.value===q.ans,msg:q.why[c.value]}:{ask:'Choose an answer first.'}}
+    const p=parse($('input').value);
+    if(!p) return {ask:'Type a number, such as 12.5'};
+    if(near(p.n,q.ans)) return !p.unit||q.units.includes(p.unit)?{ok:true}:{ask:q.unit?`Your number is right, but the answer should be in ${q.unit}.`:'Type only the number, with no words after it.'};
+    const t=q.traps.find(t=>near(p.n,t[0]));
+    return {ok:false,msg:t&&t[1]};
+  }
+  $('form').onsubmit=e=>{
+    e.preventDefault();
+    const m=mark();
+    if(m.ask){fb.textContent=m.ask;return}
+    if(!(i in first)) first[i]=m.ok;
+    if(m.ok){fb.innerHTML=`<b class="ok">Correct.</b> ${q.final}`;show.hidden=false}
+    else if(++tries<2){fb.innerHTML=`<b class="no">Not quite.</b> ${m.msg||''} Have another go, or look at the working.`;show.hidden=false}
+    else{fb.innerHTML=`<b class="no">Not quite.</b> ${m.msg||''} Here is the working.${steps(q)}`;show.hidden=true}
+    summary();setSummary(k);
+  };
+  show.onclick=()=>{fb.innerHTML=steps(q);show.hidden=true};
+  return el;
+}
+SETS.forEach((s,k)=>{const d=document.createElement('section');d.className='set';d.id='set'+k;root.append(d);draw(k)});
+summary();
+
+// ---- solved examples with voice
+const audio=new Audio();let run=0;
+const ICON='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 5V4L8 9H4zm12 .5a3.5 3.5 0 0 1 0 5v-5zm0-5.2v2.1a7 7 0 0 1 0 11.2v2.1a9 9 0 0 0 0-15.4z"/></svg>';
+EXAMPLES.forEach((e,x)=>{
+  const el=document.createElement('section');el.className='ex';
+  el.innerHTML=`<h3>${e.title}</h3><p class="ask">${e.q}</p>
+  <div class="fr">${e.frames[0]}</div>
+  <ol>${e.steps.map((t,i)=>`<li hidden><button type="button" class="say" aria-label="Listen to step ${i+1}">${ICON}</button><span><b>Step ${i+1}.</b> ${t}</span></li>`).join('')}</ol><p class="res" hidden>${e.res}</p>
+  <div class="ctl"><button type="button" class="next">Show step 1</button><button type="button" class="alt all">Play the whole example</button></div>`;
+  const $=q=>el.querySelector(q),li=[...el.querySelectorAll('li')],fr=$('.fr');let shown=0;
+  const reveal=k=>{while(shown<k){li[shown].hidden=false;shown++;fr.innerHTML=e.frames[shown];if(shown===3)$('.res').hidden=false}
+    $('.next').textContent=shown<3?`Show step ${shown+1}`:'Start this example again'};
+  // plays clip k (0 = the question); resolves when it ends, or straight away if sound is not available
+  const play=(k,id)=>new Promise(done=>{document.querySelectorAll('.ex li.on').forEach(l=>l.classList.remove('on'));if(k)li[k-1].classList.add('on');
+    const end=ok=>{audio.onended=audio.onerror=null;if(k)li[k-1].classList.remove('on');done(ok&&id===run)};
+    audio.onended=()=>end(true);audio.onerror=()=>end(false);audio.src=`audio/decimals-foundations-${x+1}-${k}.mp3`;audio.play().catch(()=>end(false))});
+  li.forEach((l,i)=>l.querySelector('button').onclick=()=>play(i+1,++run));
+  const reset=()=>{run++;audio.pause();shown=0;li.forEach(l=>{l.hidden=true;l.classList.remove('on')});fr.innerHTML=e.frames[0];$('.res').hidden=true;$('.next').textContent='Show step 1'};
+  $('.next').onclick=()=>{if(shown===3){reset();return}reveal(shown+1);play(shown,++run)};
+  $('.all').onclick=async()=>{reset();const id=++run;for(let k=0;k<4;k++){if(k)reveal(k);const ok=await play(k,id);if(id!==run)return;if(!ok){reveal(3);return}await new Promise(r=>setTimeout(r,450));if(id!==run)return}};
+  document.getElementById('exs').append(el);
+});
+// ---- video: nothing loads from YouTube until the student presses play
+const still=document.querySelector('.vid .box').innerHTML;
+const watch=()=>{
+  const v=document.getElementById('vid');run++;audio.pause();
+  if(!VIDEO_ID){v.querySelector('p').innerHTML='<b>The video is coming soon.</b>';return}
+  v.classList.add('play');v.querySelector('.box').innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${VIDEO_ID}?autoplay=1&rel=0" title="Decimals" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+  const c=document.createElement('button');c.type='button';c.className='alt';c.textContent='Close the video';const p=v.querySelector('p'),box=v.querySelector('.box'),old=[still,p.innerHTML];p.textContent='';p.append(c);
+  c.onclick=()=>{v.classList.remove('play');box.innerHTML=old[0];p.innerHTML=old[1];box.querySelector('.go').onclick=watch};
+};
+document.querySelector('.go').onclick=watch;
+// ---- printable copy: 15 questions with room for working, then an answer page
+document.getElementById('sheet').innerHTML='<h1>Decimals</h1><p class="nm">Name: ______________________________ &nbsp; Date: ______________</p>'+SETS.map((s,k)=>`<h2>${s.name}</h2>`+s.qs.map((q,j)=>`<div class="pq"><p><b>${k*5+j+1}.</b> ${q.text}</p>${q.options?`<p>${q.options.join(' &nbsp;&nbsp;&nbsp; ')}</p>`:''}${q.tiles?`<p>${q.tiles.join(' &nbsp;&nbsp;&nbsp; ')}</p>`:''}</div>`).join('')).join('')+'<div class="key"><h2>Answers</h2><ol>'+all.map(q=>`<li>${q.type==='order'?q.ans.join(', ')+'. ':''}${q.final}</li>`).join('')+'</ol><p>π+ free NZ maths resources: piplus26.github.io/piplus.nz</p></div>';
+document.getElementById('print').onclick=()=>window.print();
+</script>
+</body>
+</html>
