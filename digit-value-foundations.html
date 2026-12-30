@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What is each digit worth? | π+</title>
+<meta name="description" content="Place value worksheet for NZ numeracy: two solved examples with audio, then 15 self-marking questions with hints. Free and no sign-up.">
+<link rel="icon" href="favicon-circle.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#151416;--panel:#1E1D20;--line:#3A383D;--gold:#D9A94D;--silver:#C7CCD1;--text:#F3F1EC;--muted:#B4B0A8;--ok:#7CCB92;--no:#F0A08A}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+a{color:var(--gold)}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;padding-top:12px;padding-bottom:12px}
+header img{height:56px;width:56px;display:block}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+nav a{color:var(--silver);text-decoration:none;padding:6px 0}
+nav a:hover{color:var(--gold)}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.2;text-wrap:balance}
+h1{font-size:clamp(30px,6vw,42px);margin:28px 0 10px}
+h2{color:var(--gold);font-size:24px;margin:0 0 12px}
+.lede{color:var(--muted);margin:0 0 24px;max-width:62ch}
+.notes{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:20px;margin-bottom:28px}
+.notes ul{margin:0;padding-left:20px}
+.notes li{margin:6px 0}
+.q{border-top:1px solid var(--line);padding:26px 0}
+.q .skill{color:var(--silver);font-size:14px}
+.q p{margin:6px 0 14px;max-width:62ch}
+.q svg{display:block;width:100%;max-width:360px;height:auto;margin:0 0 16px}
+svg .s{fill:rgba(217,169,77,.2);stroke:var(--gold);stroke-width:2.5;stroke-linejoin:round}
+svg .cut{fill:var(--bg);stroke:var(--gold);stroke-width:2.5}
+svg .d{fill:none;stroke:var(--silver);stroke-width:1.5;stroke-dasharray:5 4}
+svg .dot{fill:var(--silver)}
+svg text{fill:var(--text);font:500 15px "IBM Plex Sans",system-ui,sans-serif}
+form{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+input{background:#0F0E10;color:var(--text);border:1px solid #77737C;border-radius:6px;font:inherit;padding:10px 12px;width:150px}
+button{background:var(--gold);color:#1A1408;border:0;border-radius:6px;font:600 16px "IBM Plex Sans",system-ui,sans-serif;padding:12px 20px;cursor:pointer}
+button.alt{background:none;color:var(--gold);border:1px solid var(--gold)}
+:focus-visible{outline:3px solid var(--silver);outline-offset:2px}
+.fb{margin-top:14px}
+.fb:empty{display:none}
+.fb b.ok{color:var(--ok)}.fb b.no{color:var(--no)}
+.fb ol{margin:8px 0 0;padding-left:22px}
+.fb li{margin:4px 0}
+.sum{background:var(--panel);border:1px solid var(--gold);border-radius:8px;padding:20px;margin:10px 0 40px}
+.sum table{border-collapse:collapse;width:100%}
+.sum td,.sum th{text-align:left;padding:8px 12px 8px 0;border-bottom:1px solid var(--line);font-weight:400}
+.sum td{font-variant-numeric:tabular-nums;white-space:nowrap}
+.more{margin:0 0 40px}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:15px;padding:20px 0 32px}
+:root{color-scheme:dark}
+.set{margin:36px 0 0}
+.set>h2{font-size:28px;margin:0 0 2px}
+.set>p{color:var(--muted);margin:0 0 18px}
+.q h3{font:600 19px/1.3 "IBM Plex Sans",system-ui,sans-serif;color:var(--gold);margin:0}
+.given{list-style:none;margin:0 0 16px;padding:12px 16px;border-left:3px solid var(--gold);background:var(--panel);max-width:62ch}
+.given li{margin:3px 0}
+.opts{border:0;margin:0 0 16px;padding:0;display:grid;gap:8px;max-width:520px}
+.opts label{display:flex;gap:12px;align-items:center;border:1px solid #77737C;border-radius:6px;padding:11px 14px;cursor:pointer}
+.opts label:has(:checked){border-color:var(--gold);background:rgba(217,169,77,.12)}
+.opts input{width:20px;height:20px;padding:0;margin:0;accent-color:var(--gold);flex:none}
+.tiles{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 12px}
+.tiles button{background:none;border:1px solid var(--gold);color:var(--text);min-width:76px}
+.tiles button:disabled{opacity:.4;cursor:default}
+.picked{min-height:28px;margin:0 0 14px!important;color:var(--silver)}
+.hint{margin:14px 0 0;color:var(--silver)}
+.hint p{margin:0 0 6px}
+.setsum{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:18px 20px;margin:0 0 12px}
+.setsum p{margin:0 0 12px}.setsum p:last-child{margin:0}
+.links{display:flex;flex-wrap:wrap;gap:10px 22px;margin:0 0 24px}
+
+.num{display:block;font-size:34px;font-weight:600;letter-spacing:.04em;margin-top:6px}.num u{text-decoration-color:var(--gold);text-decoration-thickness:4px;text-underline-offset:7px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.wide{max-width:1280px;margin:0 auto;padding:0 24px}
+header .wide{display:flex;align-items:center;gap:16px;padding-top:10px;padding-bottom:10px}
+header a.back{color:var(--silver);text-decoration:none}
+.page{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:48px;align-items:start}
+.vid{position:sticky;top:20px;margin-top:32px;grid-column:2;grid-row:1}
+.page main{grid-column:1;grid-row:1}
+.vid .box{position:relative;aspect-ratio:16/9;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#0F0E10}
+.vid img,.vid iframe{width:100%;height:100%;display:block;border:0;object-fit:cover}
+.vid button.go{position:absolute;inset:0;width:100%;height:100%;padding:0;background:none;border-radius:10px}
+.vid button.go::after{content:"";position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:var(--gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 5v14l11-7z' fill='%231A1408'/%3E%3C/svg%3E") 54% 50%/34px no-repeat}
+.vid p{margin:10px 0 0;color:var(--muted);font-size:15px}
+.vid b{color:var(--text)}
+.ex{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:22px;margin:0 0 20px}
+.ex h3{margin:0;font:600 16px/1.3 "IBM Plex Sans",system-ui,sans-serif;color:var(--gold)}
+.ex .ask{font-size:21px;font-weight:600;margin:4px 0 16px}
+.pv{display:flex;gap:8px;margin:0 0 18px;max-width:560px}
+.pv div{flex:1;text-align:center;min-width:0}
+.pv span{display:flex;align-items:flex-end;justify-content:center;font-size:14px;line-height:1.2;min-height:38px;color:var(--c);visibility:hidden;padding-bottom:4px}
+.pv.named span{visibility:visible}
+.pv b{display:block;border:2px solid var(--line);border-radius:8px;font:600 clamp(28px,7vw,44px)/1.5 "IBM Plex Sans",system-ui,sans-serif}
+.pv.named b{border-color:var(--c)}
+.pv.found .hit b{background:color-mix(in srgb,var(--c) 28%,transparent);box-shadow:0 0 0 2px var(--c)}
+.pv .pt{flex:none;width:18px}.pv .pt b,.pv.named .pt b{border-color:transparent}
+.pv i,.ln i{font-style:normal;color:var(--gold)}
+.ln{font-size:clamp(23px,6.6vw,34px);font-weight:600;line-height:1.55;margin:0 0 16px;white-space:nowrap}
+.ln small{font-size:15px;font-weight:400;color:var(--muted)}
+.ex ol{list-style:none;margin:0;padding:0}
+.ex li{display:flex;gap:14px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line)}
+.ex li[hidden]{display:none}
+.ex li.on{color:var(--gold)}
+.ex li span{padding-top:7px}
+.say{flex:none;width:42px;height:42px;border-radius:50%;padding:0;background:none;border:1px solid var(--gold);display:grid;place-items:center}
+.say svg{width:20px;height:20px;fill:var(--gold);display:block;margin:0;max-width:none}
+.ex .res{font-size:21px;font-weight:600;color:var(--gold);margin:12px 0 0}
+.ex .res[hidden]{display:none}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 0}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 8px}
+a.btn{display:inline-block;border:1px solid var(--gold);border-radius:6px;padding:11px 20px;font-weight:600;font-size:16px;text-decoration:none}
+.sheet{display:none}
+.who{display:flex;flex-wrap:wrap;gap:4px 18px;margin:0 0 14px;color:var(--silver)}.who b{color:var(--gold)}
+@media (max-width:900px){
+ .wide{padding:0 18px}
+ .page{display:block}
+ .vid{position:sticky;top:0;z-index:5;margin:0 -18px;padding:8px 18px;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:12px;align-items:center}
+ .vid .box{width:112px;flex:none;border-radius:6px}
+ .vid button.go::after{width:34px;height:34px;margin:-17px 0 0 -17px;background-size:20px}
+ .vid p{margin:0;font-size:14px;line-height:1.35}
+ .vid.play{display:block}.vid.play .box{width:100%}.vid.play p{margin-top:6px}
+ .pv{gap:5px}.pv span{font-size:11.5px;letter-spacing:-.01em}
+ .set,#ex,#set0{scroll-margin-top:90px}
+}
+@media print{
+ :root{color-scheme:light}
+ body{background:#fff;color:#000;font-size:12pt}
+ body>*{display:none!important}
+ body>.sheet{display:block!important}
+ .sheet h1{font-size:20pt;margin:0 0 2pt;color:#000}
+ .sheet h2{font-size:14pt;color:#000;margin:14pt 0 6pt;break-after:avoid}
+ .sheet .nm{margin:0 0 6pt}
+ .sheet .pq{break-inside:avoid;margin:0 0 8pt;padding:0 0 34pt;border-bottom:1px solid #bbb}
+ .sheet .pq p{margin:0 0 4pt}
+ .sheet .num{font-size:20pt;margin:2pt 0 4pt 16pt}.sheet .num u{text-decoration-color:#000;text-decoration-thickness:2pt;text-underline-offset:4pt}
+ .sheet .key{break-before:page}
+ .sheet .key li{margin:0 0 4pt}
+ @page{size:A4;margin:16mm}
+}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<header><div class="wide"><a href="index.html"><img src="logo-header-circle.png" alt="π+ home"></a><a class="back" href="junior-maths.html">Junior Maths</a></div></header>
+<div class="wide page">
+<aside class="vid" id="vid" aria-label="Lesson video"><div class="box"><img src="digit-value-video.jpg" alt="Which prize would you rather win, $19 or $91?" width="640" height="360"><button type="button" class="go" aria-label="Play the video"></button></div><p><b>Stuck?</b> Watch the video again. Your answers stay on the page.</p></aside>
+<main>
+<h1>What is each digit worth?</h1>
+<p class="who"><b>Foundations: get ready for Year 9</b></p>
+<p class="lede">Get your pen, book and calculator. Go through two solved examples, then try 15 questions that mark themselves.</p>
+<div class="tools"><button type="button" class="alt" id="print">Print or save as PDF</button><a class="btn" href="digit-value-foundations-practice.pdf">Extra practice: 20 questions (PDF)</a><a class="btn" href="digit-value-foundations-practice-answers.pdf">Extra practice answers (PDF)</a></div>
+<section class="set" id="ex"><h2>Solved examples</h2><p>Take one step at a time. You can listen, or read along if you have no sound.</p><div id="exs"></div></section>
+<div id="sets"></div>
+<section class="sum" aria-live="polite" style="margin-top:36px"><h2>Your score</h2><div id="sum"></div></section>
+</main>
+</div>
+<footer><div class="wide">π+ free NZ maths resources. Your answers stay on this page and are not saved or sent anywhere. <a href="privacy.html">Privacy</a> · <a href="mailto:piplusnz@gmail.com">piplusnz@gmail.com</a></div></footer>
+<div class="sheet" id="sheet"></div>
+<script src="videos.js"></script>
+<script>
+const VIDEO_ID=VIDEOS['digit-value']||'';   // YouTube ids are in videos.js
+const SETS=[{"name": "Beginner", "blurb": "Numbers up to hundreds and thousands. Question 1 is started for you.", "qs": [{"type": "num", "text": "A movie ticket costs $24. What is the 2 worth?", "ans": 20, "steps": ["The 4 is in the ones place.", "The 2 is in the tens place.", "2 tens = 20"], "final": "2 tens = $20", "traps": [[2, "That is the digit. What is it worth in the tens place?"], [200, "That is one place too big. The 2 is in the tens place."], [24, "That is the whole price. What is only the 2 worth?"]], "hints": ["Start from the right. The 4 is in the ones place. Which place comes next?", "The 2 is in the tens place. How much is 2 tens?"], "pre": "", "unit": "", "units": [], "skill": "What a digit is worth", "given": ["The 4 is in the ones place.", "The 2 is in the tens place.", "So the 2 is worth 2 tens = ?"]}, {"type": "num", "text": "What is the underlined digit worth?<span class=\"num\"><u>1</u>86<span class=\"sr\">, the 1 is underlined</span></span>", "ans": 100, "steps": ["Name the places from the right: 6 ones, 8 tens, 1 hundred.", "1 hundred = 100"], "final": "1 hundred = 100", "traps": [[1, "That is the digit. What is it worth in its place?"], [10, "That is one place too small. Name the places again from the right."], [1000, "That is one place too big. Name the places again from the right."]], "hints": ["Name the places from the right: ones, tens, and then?", "The 1 is in the hundreds place."], "pre": "", "unit": "", "units": [], "skill": "What a digit is worth"}, {"type": "choice", "text": "Which digit is in the hundreds place in 739?", "options": ["7", "3", "9"], "ans": 0, "why": ["", "The 3 is in the tens place.", "The 9 is in the ones place."], "steps": ["Name the places from the right: 9 ones, 3 tens, 7 hundreds.", "The 7 is in the hundreds place."], "final": "The 7 is in the hundreds place.", "hints": [], "skill": "Finding a place"}, {"type": "num", "text": "What is the underlined digit worth?<span class=\"num\">6<u>4</u>8<span class=\"sr\">, the 4 is underlined</span></span>", "ans": 40, "steps": ["Name the places from the right: 8 ones, 4 tens, 6 hundreds.", "4 tens = 40"], "final": "4 tens = 40", "traps": [[4, "That is the digit. What is it worth in its place?"], [400, "That is one place too big. The 4 is second from the right."], [48, "Only count the 4, not the 8 after it."]], "hints": [], "pre": "", "unit": "", "units": [], "skill": "What a digit is worth"}, {"type": "choice", "text": "In which number is the 5 worth 500?", "options": ["1,052", "2,540", "5,108", "385"], "ans": 1, "why": ["Here the 5 is in the tens place, so it is worth 50.", "", "Here the 5 is in the thousands place, so it is worth 5,000.", "Here the 5 is in the ones place, so it is worth 5."], "steps": ["500 is 5 hundreds, so look for a 5 in the hundreds place.", "In 2,540 the 5 is third from the right. That is the hundreds place."], "final": "In 2,540 the 5 is in the hundreds place.", "hints": [], "skill": "Finding a place"}]}, {"name": "Developing", "blurb": "Bigger numbers. One of these has a mistake to find.", "qs": [{"type": "num", "text": "A motorbike costs $7,392. What is the 7 worth?", "ans": 7000, "steps": ["Name the places from the right: 2 ones, 9 tens, 3 hundreds, 7 thousands.", "7 thousands = 7,000"], "final": "7 thousands = $7,000", "traps": [[7, "That is the digit. What is it worth in its place?"], [700, "That is one place too small. Count the digits after the 7."], [70000, "That is one place too big. Count the digits after the 7."]], "hints": ["Name each place, starting from the right.", "There are three digits after the 7, so it is in the thousands place."], "pre": "", "unit": "", "units": [], "skill": "What a digit is worth"}, {"type": "num", "text": "What is the underlined digit worth?<span class=\"num\">5,<u>6</u>78<span class=\"sr\">, the 6 is underlined</span></span>", "ans": 600, "steps": ["Name the places from the right: 8 ones, 7 tens, 6 hundreds, 5 thousands.", "6 hundreds = 600"], "final": "6 hundreds = 600", "traps": [[6, "That is the digit. What is it worth in its place?"], [60, "That is one place too small. The 6 is third from the right."], [6000, "That is one place too big. The 6 is third from the right."], [678, "Only count the 6, not the digits after it."]], "hints": ["Name each place, starting from the right.", "The 6 is third from the right. Which place is that?"], "pre": "", "unit": "", "units": [], "skill": "What a digit is worth"}, {"type": "num", "text": "A loaded truck weighs 15,870 kilograms. What is the 5 worth?", "ans": 5000, "steps": ["Name the places from the right: 0 ones, 7 tens, 8 hundreds, 5 thousands, 1 ten thousand.", "5 thousands = 5,000"], "final": "5 thousands = 5,000 kilograms", "traps": [[5, "That is the digit. What is it worth in its place?"], [500, "That is one place too small. Count the digits after the 5."], [50000, "That is one place too big. Count the digits after the 5."], [15000, "That is the 1 and the 5 together. What is only the 5 worth?"]], "hints": [], "pre": "", "unit": "", "units": [], "skill": "What a digit is worth"}, {"type": "num", "text": "Spot the mistake. Sione says the 3 in 4,316 is worth 30. What is the 3 really worth?", "ans": 300, "steps": ["Name the places from the right: 6 ones, 1 ten, 3 hundreds, 4 thousands.", "The 3 is in the hundreds place, not the tens place.", "3 hundreds = 300"], "final": "3 hundreds = 300", "traps": [[30, "That is what Sione said. Count the digits after the 3."], [3, "That is the digit. What is it worth in its place?"], [3000, "That is one place too big. Count the digits after the 3."]], "hints": [], "pre": "", "unit": "", "units": [], "skill": "What a digit is worth"}, {"type": "choice", "text": "In which number is the 9 worth the most?", "options": ["4,895", "1,962", "9,104", "8,079"], "ans": 2, "why": ["Here the 9 is worth 90.", "Here the 9 is worth 900. Can you find a bigger one?", "", "Here the 9 is worth 9."], "steps": ["Work out what the 9 is worth each time: 90, 900, 9,000 and 9.", "9,000 is the most, so the answer is 9,104."], "final": "In 9,104 the 9 is worth 9,000.", "hints": [], "skill": "Comparing digits"}]}, {"name": "Pro", "blurb": "Big numbers and puzzles. Use your calculator to check your answers.", "qs": [{"type": "num", "text": "What is the underlined digit worth?<span class=\"num\">5,<u>2</u>74,630<span class=\"sr\">, the 2 is underlined</span></span>", "ans": 200000, "steps": ["Split the number into groups of three: 5 million, 274 thousand, 630.", "The 2 is worth 2 hundreds in the thousands group.", "That is 2 hundred thousands = 200,000"], "final": "2 hundred thousands = 200,000", "traps": [[2, "That is the digit. What is it worth in its place?"], [200, "The 2 is in the thousands group, so it is 200 thousand."], [20000, "That is one place too small. Count the digits after the 2."], [2000000, "That is one place too big. Count the digits after the 2."]], "hints": ["Split the number into groups of three: 5 million, 274 thousand, 630.", "The 2 is at the front of 274 thousand. So how many thousands is it worth?"], "pre": "", "unit": "", "units": [], "skill": "What a digit is worth"}, {"type": "num", "text": "Look at the two 4s in 46,408. How many times bigger is the value of the first 4 than the value of the second 4?", "ans": 100, "steps": ["The first 4 is in the ten thousands place: 40,000", "The second 4 is in the hundreds place: 400", "40,000 ÷ 400 = 100"], "final": "40,000 is 100 times bigger than 400.", "traps": [[10, "That is for one place to the left. How many places apart are the 4s?"], [1000, "Too many. How many places apart are the 4s?"], [2, "They are 2 places apart. Each place makes the value 10 times bigger."], [39600, "That is how much more it is. The question asks how many times bigger."], [1, "The digits are the same, but what is each one worth?"]], "hints": ["Work out what each 4 is worth.", "The first 4 is worth 40,000 and the second is worth 400. Divide."], "pre": "", "unit": "", "units": [], "skill": "Comparing digits"}, {"type": "num", "text": "Look at the two 8s in 8,385. How much more is the first 8 worth than the second 8?", "ans": 7920, "steps": ["The first 8 is worth 8,000.", "The second 8 is worth 80.", "8,000 − 80 = 7,920"], "final": "8,000 − 80 = 7,920", "traps": [[8000, "That is what the first 8 is worth. Now take away what the second 8 is worth."], [7200, "The second 8 is in the tens place, so it is worth 80, not 800."], [7992, "The second 8 is in the tens place, so it is worth 80, not 8."], [100, "That is how many times bigger. The question asks how much more."], [0, "The digits are the same, but what is each one worth?"]], "hints": [], "pre": "", "unit": "", "units": [], "skill": "Comparing digits"}, {"type": "order", "text": "What is the 6 worth in each number? Put the numbers in order, starting with the one where the 6 is worth the least.", "tiles": ["6,210", "1,364", "62,903", "5,026", "8,650"], "ans": ["5,026", "1,364", "8,650", "6,210", "62,903"], "msg": "Work out what the 6 is worth in each number first.", "steps": ["5,026: the 6 is worth 6", "1,364: the 6 is worth 60", "8,650: the 6 is worth 600", "6,210: the 6 is worth 6,000", "62,903: the 6 is worth 60,000"], "final": "The 6 is worth 6, 60, 600, 6,000 and 60,000.", "hints": [], "skill": "Comparing digits"}, {"type": "num", "text": "A used car costs $3,158. The seller swaps the 3 and the 8 by mistake. How many dollars more is the new price?", "ans": 4995, "steps": ["Swap the 3 and the 8: the new price is $8,153.", "8,153 − 3,158 = 4,995"], "final": "8,153 − 3,158 = $4,995", "traps": [[8153, "That is the new price. How much more is it than $3,158?"], [5000, "Close. The ones place changes too: the 8 becomes a 3."], [5005, "Check the ones place: the new price ends in 3, not 8."], [-4995, "The size is right. Give the answer as a positive number."]], "hints": [], "pre": "", "unit": "", "units": [], "skill": "Comparing digits"}]}];
+const EXAMPLES=[{"title": "Example 1", "q": "A laptop costs $1,475. What is the 4 worth?", "steps": ["Name each place, starting from the right: ones, tens, hundreds, thousands.", "Find the 4. It’s in the hundreds place.", "4 hundreds is 400. So the 4 is worth $400."], "frames": ["<div class=\"pv\"><div class=\"\" style=\"--c:#B79AF0\"><span>Thousands</span><b>1</b></div><div class=\"\" style=\"--c:#EF8A6E\"><span>Hundreds</span><b>4</b></div><div class=\"\" style=\"--c:#E2B04E\"><span>Tens</span><b>7</b></div><div class=\"\" style=\"--c:#79C4EE\"><span>Ones</span><b>5</b></div></div>", "<div class=\"pv named\"><div class=\"\" style=\"--c:#B79AF0\"><span>Thousands</span><b>1</b></div><div class=\"\" style=\"--c:#EF8A6E\"><span>Hundreds</span><b>4</b></div><div class=\"\" style=\"--c:#E2B04E\"><span>Tens</span><b>7</b></div><div class=\"\" style=\"--c:#79C4EE\"><span>Ones</span><b>5</b></div></div>", "<div class=\"pv named found\"><div class=\"\" style=\"--c:#B79AF0\"><span>Thousands</span><b>1</b></div><div class=\"hit\" style=\"--c:#EF8A6E\"><span>Hundreds</span><b>4</b></div><div class=\"\" style=\"--c:#E2B04E\"><span>Tens</span><b>7</b></div><div class=\"\" style=\"--c:#79C4EE\"><span>Ones</span><b>5</b></div></div>", "<div class=\"pv named found\"><div class=\"\" style=\"--c:#B79AF0\"><span>Thousands</span><b>1</b></div><div class=\"hit\" style=\"--c:#EF8A6E\"><span>Hundreds</span><b>4</b></div><div class=\"\" style=\"--c:#E2B04E\"><span>Tens</span><b>7</b></div><div class=\"\" style=\"--c:#79C4EE\"><span>Ones</span><b>5</b></div></div>"], "res": "4 hundreds = $400"}, {"title": "Example 2", "q": "A city has 63,208 people. What is the 6 worth?", "steps": ["Name each place, starting from the right: ones, tens, hundreds, thousands, ten thousands.", "Find the 6. It’s in the ten thousands place.", "6 ten thousands is 60,000. So the 6 is worth 60,000 people."], "frames": ["<div class=\"pv\"><div class=\"\" style=\"--c:#74CB92\"><span>Ten thousands</span><b>6</b></div><div class=\"\" style=\"--c:#B79AF0\"><span>Thousands</span><b>3</b></div><div class=\"\" style=\"--c:#EF8A6E\"><span>Hundreds</span><b>2</b></div><div class=\"\" style=\"--c:#E2B04E\"><span>Tens</span><b>0</b></div><div class=\"\" style=\"--c:#79C4EE\"><span>Ones</span><b>8</b></div></div>", "<div class=\"pv named\"><div class=\"\" style=\"--c:#74CB92\"><span>Ten thousands</span><b>6</b></div><div class=\"\" style=\"--c:#B79AF0\"><span>Thousands</span><b>3</b></div><div class=\"\" style=\"--c:#EF8A6E\"><span>Hundreds</span><b>2</b></div><div class=\"\" style=\"--c:#E2B04E\"><span>Tens</span><b>0</b></div><div class=\"\" style=\"--c:#79C4EE\"><span>Ones</span><b>8</b></div></div>", "<div class=\"pv named found\"><div class=\"hit\" style=\"--c:#74CB92\"><span>Ten thousands</span><b>6</b></div><div class=\"\" style=\"--c:#B79AF0\"><span>Thousands</span><b>3</b></div><div class=\"\" style=\"--c:#EF8A6E\"><span>Hundreds</span><b>2</b></div><div class=\"\" style=\"--c:#E2B04E\"><span>Tens</span><b>0</b></div><div class=\"\" style=\"--c:#79C4EE\"><span>Ones</span><b>8</b></div></div>", "<div class=\"pv named found\"><div class=\"hit\" style=\"--c:#74CB92\"><span>Ten thousands</span><b>6</b></div><div class=\"\" style=\"--c:#B79AF0\"><span>Thousands</span><b>3</b></div><div class=\"\" style=\"--c:#EF8A6E\"><span>Hundreds</span><b>2</b></div><div class=\"\" style=\"--c:#E2B04E\"><span>Tens</span><b>0</b></div><div class=\"\" style=\"--c:#79C4EE\"><span>Ones</span><b>8</b></div></div>"], "res": "6 ten thousands = 60,000 people"}];
+// Reads "44", "0.42 g", "1,200", "900 000", "$6", "3/5". Returns {n, unit} or null.
+function parse(s){
+  s=s.trim().toLowerCase().replace(/−/g,'-').replace(/(\d)[, ](?=\d{3}(\D|$))/g,'$1').replace(/^[$=]\s*/,'');
+  const m=s.match(/^(-?\d*\.?\d+|-?\d+\.)(?:\s*\/\s*(\d+\.?\d*))?\s*(.*)$/);
+  if(!m) return null;
+  const n=m[2]?parseFloat(m[1])/parseFloat(m[2]):parseFloat(m[1]);
+  return isFinite(n)?{n,unit:m[3].replace(/[\s.]/g,'')}:null;
+}
+const near=(a,b)=>Math.abs(a-b)<=1e-9*Math.max(1,Math.abs(b));
+const first={};   // question number -> right on the first try?
+const all=SETS.flatMap(s=>s.qs), root=document.getElementById('sets');
+const steps=q=>'<ol>'+q.steps.map(s=>`<li>${s}</li>`).join('')+'</ol>';
+function advice(right,k){
+  const next=SETS[k+1];
+  if(right===5) return next?`All 5 right first time. You are ready for ${next.name}.`:'All 5 right first time. You have finished the hardest set.';
+  if(right>=3) return next?`Good work. Read the working for the ones you missed, then try ${next.name}.`:'Good work. Read the working for the ones you missed.';
+  return 'Go back to the solved examples, read the working for each question, then try this set again.';
+}
+function summary(){
+  const done=Object.keys(first).length,right=Object.values(first).filter(Boolean).length,el=document.getElementById('sum');
+  if(!done){el.innerHTML='<p>Answer a question and your score appears here.</p>';return}
+  let h=`<p>${right} right first time out of ${done} answered. There are ${all.length} questions.</p><table>`;
+  SETS.forEach((s,k)=>{const ids=s.qs.map((_,j)=>k*5+j).filter(i=>i in first);h+=`<tr><th scope="row">${s.name}</th><td>${ids.length?ids.filter(i=>first[i]).length+' of '+ids.length+' right':'Not started'}</td></tr>`});
+  h+='</table>';
+  if(done===all.length){
+    const weak=[...new Set(all.filter((q,i)=>!first[i]).map(q=>q.skill.toLowerCase()))];
+    h+='<p>'+(weak.length?'Work on next: '+weak.join(', ')+'.':'You got every question right first time.')+'</p>';
+  }
+  el.innerHTML=h;
+}
+function setSummary(k){
+  const ids=SETS[k].qs.map((_,j)=>k*5+j),box=document.getElementById('ss'+k);
+  if(!ids.every(i=>i in first)){box.hidden=true;return}
+  const right=ids.filter(i=>first[i]).length;
+  box.innerHTML=`<p><b>${SETS[k].name}: ${right} out of 5 right first time.</b> ${advice(right,k)}</p><p><button type="button" class="alt">Try this set again</button></p>`;
+  box.querySelector('button').onclick=()=>{ids.forEach(i=>delete first[i]);draw(k);summary();document.getElementById('set'+k).scrollIntoView()};
+  box.hidden=false;
+}
+function draw(k){
+  const s=SETS[k],sec=document.getElementById('set'+k);
+  sec.innerHTML=`<h2>${s.name}</h2><p>${s.blurb}</p>`;
+  s.qs.forEach((q,j)=>sec.append(card(q,k,k*5+j)));
+  const b=document.createElement('div');b.className='setsum';b.id='ss'+k;b.hidden=true;b.setAttribute('aria-live','polite');sec.append(b);
+}
+function card(q,k,i){
+  const el=document.createElement('section');el.className='q';
+  let ask='';
+  if(q.type==='num') ask=`${q.pre?`<span>${q.pre}</span>`:''}<input id="a${i}" aria-label="Answer to question ${i+1}" aria-describedby="p${i}" autocomplete="off">${q.unit?`<span>${q.unit}</span>`:''}`;
+  const opts=q.type==='choice'?`<fieldset class="opts" aria-labelledby="p${i}">${q.options.map((o,n)=>`<label><input type="radio" name="r${i}" value="${n}"> <span>${o}</span></label>`).join('')}</fieldset>`:'';
+  const tiles=q.type==='order'?`<div class="tiles">${q.tiles.map(t=>`<button type="button">${t}</button>`).join('')}</div><p class="picked" aria-live="polite"></p>`:'';
+  el.innerHTML=`<h3>Question ${i+1}</h3><div class="skill">${q.skill}</div><p id="p${i}">${q.text}</p>
+  ${q.given?`<ul class="given">${q.given.map(g=>`<li>${g}</li>`).join('')}</ul>`:''}
+  <form novalidate>${opts||tiles?`<div style="flex-basis:100%">${opts}${tiles}</div>`:''}${ask}<button>Check</button>${q.type==='order'?'<button type="button" class="alt clear">Start again</button>':''}${q.hints.length?'<button type="button" class="alt hintb">Hint</button>':''}<button type="button" class="alt show" hidden>Show the working</button></form><div class="hint" aria-live="polite"></div><div class="fb" aria-live="polite"></div>`;
+  const $=s=>el.querySelector(s),fb=$('.fb'),show=$('.show');
+  let tries=0,shown=0,pick=[];
+  if($('.hintb')) $('.hintb').onclick=e=>{
+    const p=document.createElement('p');p.innerHTML=`<b>Hint ${++shown}:</b> ${q.hints[shown-1]}`;$('.hint').append(p);
+    if(shown<q.hints.length) e.target.textContent='Another hint'; else e.target.hidden=true;
+  };
+  const drawPick=()=>{$('.picked').textContent=pick.length?'Your order: '+pick.join(', '):'Tap the numbers in order.'};
+  if(q.type==='order'){
+    drawPick();
+    el.querySelectorAll('.tiles button').forEach(b=>b.onclick=()=>{pick.push(b.textContent);b.disabled=true;drawPick()});
+    $('.clear').onclick=()=>{pick=[];el.querySelectorAll('.tiles button').forEach(b=>b.disabled=false);drawPick();fb.textContent=''};
+  }
+  function mark(){
+    if(q.type==='order') return pick.length<q.tiles.length?{ask:'Tap all the numbers first.'}:{ok:pick.join()===q.ans.join(),msg:q.msg};
+    if(q.type==='choice'){const c=$('input:checked');return c?{ok:+c.value===q.ans,msg:q.why[c.value]}:{ask:'Choose an answer first.'}}
+    const p=parse($('input').value);
+    if(!p) return {ask:'Type a number, such as 12.5'};
+    if(near(p.n,q.ans)) return !p.unit||q.units.includes(p.unit)?{ok:true}:{ask:q.unit?`Your number is right, but the answer should be in ${q.unit}.`:'Type only the number, with no words after it.'};
+    const t=q.traps.find(t=>near(p.n,t[0]));
+    return {ok:false,msg:t&&t[1]};
+  }
+  $('form').onsubmit=e=>{
+    e.preventDefault();
+    const m=mark();
+    if(m.ask){fb.textContent=m.ask;return}
+    if(!(i in first)) first[i]=m.ok;
+    if(m.ok){fb.innerHTML=`<b class="ok">Correct.</b> ${q.final}`;show.hidden=false}
+    else if(++tries<2){fb.innerHTML=`<b class="no">Not quite.</b> ${m.msg||''} Have another go, or look at the working.`;show.hidden=false}
+    else{fb.innerHTML=`<b class="no">Not quite.</b> ${m.msg||''} Here is the working.${steps(q)}`;show.hidden=true}
+    summary();setSummary(k);
+  };
+  show.onclick=()=>{fb.innerHTML=steps(q);show.hidden=true};
+  return el;
+}
+SETS.forEach((s,k)=>{const d=document.createElement('section');d.className='set';d.id='set'+k;root.append(d);draw(k)});
+summary();
+
+// ---- solved examples with voice
+const audio=new Audio();let run=0;
+const ICON='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 5V4L8 9H4zm12 .5a3.5 3.5 0 0 1 0 5v-5zm0-5.2v2.1a7 7 0 0 1 0 11.2v2.1a9 9 0 0 0 0-15.4z"/></svg>';
+EXAMPLES.forEach((e,x)=>{
+  const el=document.createElement('section');el.className='ex';
+  el.innerHTML=`<h3>${e.title}</h3><p class="ask">${e.q}</p>
+  <div class="fr">${e.frames[0]}</div>
+  <ol>${e.steps.map((t,i)=>`<li hidden><button type="button" class="say" aria-label="Listen to step ${i+1}">${ICON}</button><span><b>Step ${i+1}.</b> ${t}</span></li>`).join('')}</ol><p class="res" hidden>${e.res}</p>
+  <div class="ctl"><button type="button" class="next">Show step 1</button><button type="button" class="alt all">Play the whole example</button></div>`;
+  const $=q=>el.querySelector(q),li=[...el.querySelectorAll('li')],fr=$('.fr');let shown=0;
+  const reveal=k=>{while(shown<k){li[shown].hidden=false;shown++;fr.innerHTML=e.frames[shown];if(shown===3)$('.res').hidden=false}
+    $('.next').textContent=shown<3?`Show step ${shown+1}`:'Start this example again'};
+  // plays clip k (0 = the question); resolves when it ends, or straight away if sound is not available
+  const play=(k,id)=>new Promise(done=>{document.querySelectorAll('.ex li.on').forEach(l=>l.classList.remove('on'));if(k)li[k-1].classList.add('on');
+    const end=ok=>{audio.onended=audio.onerror=null;if(k)li[k-1].classList.remove('on');done(ok&&id===run)};
+    audio.onended=()=>end(true);audio.onerror=()=>end(false);audio.src=`audio/digit-value-foundations-${x+1}-${k}.mp3`;audio.play().catch(()=>end(false))});
+  li.forEach((l,i)=>l.querySelector('button').onclick=()=>play(i+1,++run));
+  const reset=()=>{run++;audio.pause();shown=0;li.forEach(l=>{l.hidden=true;l.classList.remove('on')});fr.innerHTML=e.frames[0];$('.res').hidden=true;$('.next').textContent='Show step 1'};
+  $('.next').onclick=()=>{if(shown===3){reset();return}reveal(shown+1);play(shown,++run)};
+  $('.all').onclick=async()=>{reset();const id=++run;for(let k=0;k<4;k++){if(k)reveal(k);const ok=await play(k,id);if(id!==run)return;if(!ok){reveal(3);return}await new Promise(r=>setTimeout(r,450));if(id!==run)return}};
+  document.getElementById('exs').append(el);
+});
+// ---- video: nothing loads from YouTube until the student presses play
+const still=document.querySelector('.vid .box').innerHTML;
+const watch=()=>{
+  const v=document.getElementById('vid');run++;audio.pause();
+  if(!VIDEO_ID){v.querySelector('p').innerHTML='<b>The video is coming soon.</b>';return}
+  v.classList.add('play');v.querySelector('.box').innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${VIDEO_ID}?autoplay=1&rel=0" title="What is each digit worth?" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+  const c=document.createElement('button');c.type='button';c.className='alt';c.textContent='Close the video';const p=v.querySelector('p'),box=v.querySelector('.box'),old=[still,p.innerHTML];p.textContent='';p.append(c);
+  c.onclick=()=>{v.classList.remove('play');box.innerHTML=old[0];p.innerHTML=old[1];box.querySelector('.go').onclick=watch};
+};
+document.querySelector('.go').onclick=watch;
+// ---- printable copy: 15 questions with room for working, then an answer page
+document.getElementById('sheet').innerHTML='<h1>What is each digit worth?</h1><p class="nm">Name: ______________________________ &nbsp; Date: ______________</p>'+SETS.map((s,k)=>`<h2>${s.name}</h2>`+s.qs.map((q,j)=>`<div class="pq"><p><b>${k*5+j+1}.</b> ${q.text}</p>${q.options?`<p>${q.options.join(' &nbsp;&nbsp;&nbsp; ')}</p>`:''}${q.tiles?`<p>${q.tiles.join(' &nbsp;&nbsp;&nbsp; ')}</p>`:''}</div>`).join('')).join('')+'<div class="key"><h2>Answers</h2><ol>'+all.map(q=>`<li>${q.type==='order'?q.ans.join(', ')+'. ':''}${q.final}</li>`).join('')+'</ol><p>π+ free NZ maths resources: piplus26.github.io/piplus.nz</p></div>';
+document.getElementById('print').onclick=()=>window.print();
+</script>
+</body>
+</html>
