@@ -1,28 +1,31 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-NZ">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Privacy — π+</title>
 <link rel="stylesheet" href="styles.css">
 <link rel="icon" type="image/png" href="favicon-circle.png">
+<script src="site.js"></script>
 </head>
 <body>
 
+<a class="skip" href="#main">Skip to the main part</a>
 <header class="site">
   <div class="topbar">
-    <div class="brand"><a href="index.html"><img src="logo-header-circle.png" alt="π+ logo" class="logo-img"></a></div>
-    <nav class="primary">
+    <div class="brand"><a href="index.html"><img src="logo-header-circle.png" alt="π+ home" class="logo-img"></a></div>
+    <button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 4h16M2 10h16M2 16h16"/></svg>Menu</button>
+    <nav class="primary" id="menu" aria-label="Main">
       <a href="index.html">Home</a>
       <a href="numeracy.html">Numeracy</a>
       <a href="junior-maths.html">Junior Maths</a>
       <a href="senior-maths.html">Senior Maths</a>
-      <a href="working-out.html">The Working Out</a>
       <a href="about.html">About</a>
     </nav>
   </div>
 </header>
 
+<main id="main">
 <section class="page-banner">
   <div class="wrap">
     <div class="eyebrow">Privacy</div>
@@ -34,35 +37,40 @@
 <section class="content" style="padding-top:12px;">
   <div class="wrap">
    <div style="max-width:640px;">
+    <h2 style="font-size:20px; margin:32px 0 10px;">Who we are</h2>
+    <p style="margin:0 0 12px;">π+ is a free maths website run by a maths teacher in Christchurch, New Zealand. Contact us at <a href="mailto:piplusnz@gmail.com" style="color:var(--gold); text-decoration:underline;">piplusnz@gmail.com</a>.</p>
     <h2 style="font-size:20px; margin:32px 0 10px;">What we don’t collect</h2>
     <ul style="margin:0; padding-left:20px;">
       <li style="margin:6px 0;">We don’t ask for your name, age, school or email address.</li>
       <li style="margin:6px 0;">We don’t save your practice answers or results. They are checked on your own device and are not sent to us.</li>
+      <li style="margin:6px 0;">If you tick a lesson as done, the tick is saved only in your own browser. It is not sent to us, and clearing your browser’s site data removes it.</li>
       <li style="margin:6px 0;">We don’t use cookies, adverts or visitor tracking on our pages.</li>
     </ul>
     <h2 style="font-size:20px; margin:32px 0 10px;">What other companies can see</h2>
     <p style="margin:0 0 12px;">Two companies help this site work. Like any website you visit, they receive your IP address, which is the number that identifies your internet connection.</p>
     <ul style="margin:0; padding-left:20px;">
       <li style="margin:6px 0;"><b>GitHub</b> hosts the site. It records visitors’ IP addresses for security. Read <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" style="color:var(--gold); text-decoration:underline;">GitHub’s privacy statement</a>.</li>
-      <li style="margin:6px 0;"><b>Google</b> supplies the fonts, so your browser contacts Google when a page loads. Read <a href="https://policies.google.com/privacy" style="color:var(--gold); text-decoration:underline;">Google’s privacy policy</a>. Google also owns YouTube. Some worksheets have a lesson video, and nothing loads from YouTube until you press play. When you do, YouTube receives your IP address and may collect information about what you watch.</li>
+      <li style="margin:6px 0;"><b>Google</b> supplies the fonts, so your browser contacts Google when a page loads. Read <a href="https://policies.google.com/privacy" style="color:var(--gold); text-decoration:underline;">Google’s privacy policy</a>. Google also owns YouTube. Some worksheets have a lesson video, and nothing loads from YouTube until you press play. When you do, YouTube receives your IP address, may save information on your device, and may collect information about what you watch. We use YouTube’s privacy-enhanced player, which does not use what you watch here to personalise your YouTube account.</li>
     </ul>
     <p style="margin:12px 0;">We don’t receive a list of visitors or their IP addresses from either company.</p>
     <h2 style="font-size:20px; margin:32px 0 10px;">If you email us</h2>
-    <p style="margin:0 0 12px;">If you write to <a href="mailto:piplusnz@gmail.com" style="color:var(--gold); text-decoration:underline;">piplusnz@gmail.com</a>, we will see your email address and anything you include. The email is stored in our Gmail account. We use it only to reply to you, and we won’t share it unless the law requires us to.</p>
-    <p style="margin:0 0 12px;">If you are a student, please leave out your school, home address and phone number. We don’t need them to help with a maths question.</p>
+    <p style="margin:0 0 12px;">If you write to <a href="mailto:piplusnz@gmail.com" style="color:var(--gold); text-decoration:underline;">piplusnz@gmail.com</a>, we will see your email address and anything you include. Writing to us is your choice. The email is stored in our Gmail account, on Google’s servers, which may be outside New Zealand. We use it only to reply to you, and we won’t share it unless the law requires us to. We delete it when we no longer need it.</p>
+    <p style="margin:0 0 12px;">If you are a student, please leave out your full name, school, home address and phone number. We don’t need them to help with a maths question.</p>
     <h2 style="font-size:20px; margin:32px 0 10px;">Your rights</h2>
     <p style="margin:0 0 12px;">You can ask to see, correct or delete anything you have emailed us. Parents and caregivers can also contact us with questions about their child’s privacy.</p>
     <p style="margin:0 0 12px;">If you are not happy with our answer, you can contact the <a href="https://www.privacy.org.nz/" style="color:var(--gold); text-decoration:underline;">Office of the Privacy Commissioner</a> on 0800 803 909.</p>
     <h2 style="font-size:20px; margin:32px 0 10px;">Changes to this page</h2>
     <p style="margin:0 0 12px;">If the site starts working differently, we will update this page first.</p>
-    <p style="margin:0; color:var(--muted);">Last updated: 31 December 2026</p>
+    <p style="margin:0; color:var(--muted);">Last updated: 2 January 2027</p>
    </div>
   </div>
 </section>
 
+</main>
+
 <footer>
   <div class="wrap footer-row">
-    <div>© π+ — free NZ maths resources · <a href="mailto:piplusnz@gmail.com" style="color:var(--gold);">piplusnz@gmail.com</a> · <a href="privacy.html" style="color:var(--gold);">Privacy</a></div>
+    <div>© π+ free NZ maths resources · <a href="mailto:piplusnz@gmail.com">piplusnz@gmail.com</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></div>
   </div>
 </footer>
 

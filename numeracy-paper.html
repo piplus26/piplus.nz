@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About the numeracy paper — π+</title>
+<meta name="description" content="What the NCEA numeracy paper looks like, how it is marked, real papers to look at, and a practice situation you can try. Free, for students in New Zealand.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" type="image/png" href="favicon-circle.png">
+<script src="site.js"></script>
+<style>
+.np{max-width:760px;color-scheme:dark}
+.np section{padding:34px 0 0;scroll-margin-top:10px}
+.np h2{font-size:26px;margin:0 0 10px}.np h3{font-size:19px;margin:24px 0 6px}
+.np p{margin:0 0 14px;max-width:64ch}.np ul,.np ol{margin:0 0 14px;padding-left:22px;max-width:64ch}.np li{margin:6px 0}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 18px;padding:0;list-style:none}
+.np .facts{max-width:none;padding:0}.facts li{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:0!important;font-size:15px;color:var(--muted);line-height:1.45}.facts b{display:block;color:var(--ink);font-size:21px;line-height:1.3}
+.jump{display:flex;flex-wrap:wrap;gap:8px 10px;margin:22px 0 0}.jump a{border:1px solid var(--line);border-radius:20px;padding:9px 16px;font-size:15px;text-decoration:none!important;color:var(--ink)!important}.jump a:hover{border-color:var(--gold)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px;margin:0 0 16px}.card>:last-child{margin-bottom:0}
+.sit{color-scheme:light;background:#FFFDF8;color:#111;border-radius:10px;padding:16px;margin:0 0 14px}.sit svg{display:block;width:100%;max-width:520px;height:auto;margin:0 auto}.sit svg text{fill:#111;font:500 15px "IBM Plex Sans",system-ui,sans-serif}.sit .gt{display:block;text-align:center;margin-bottom:8px}
+.poster{max-width:400px;margin:0 auto;border:3px solid var(--p);border-radius:12px;overflow:hidden}.poster .pt1{display:block;background:var(--p);color:#fff;text-align:center;font-size:20px;padding:8px 12px}.poster div{display:flex;justify-content:space-between;gap:16px;padding:8px 16px;border-top:1px solid #DDD}
+.part{border-top:1px solid var(--line);padding:18px 0}.part p{margin:0 0 10px}.part>p:first-child b{color:var(--gold)}
+.np input[type=text]{background:#0F0E10;color:var(--ink);border:1px solid #8A8690;border-radius:8px;font:inherit;font-size:17px;padding:11px 12px;width:140px}
+.np textarea{display:block;width:100%;min-height:110px;background:#0F0E10;color:var(--ink);border:1px solid #8A8690;border-radius:8px;font:inherit;font-size:16px;padding:11px 12px}
+.opts{border:0;margin:0;padding:0;display:grid;gap:8px}.opts legend{padding:0}.opts label{display:flex;gap:12px;align-items:center;border:1px solid #8A8690;border-radius:8px;padding:11px 14px;cursor:pointer}.opts label:has(:checked){border-color:var(--gold);background:rgba(217,169,77,.12)}.opts input{width:20px;height:20px;margin:0;accent-color:var(--gold);flex:none}
+.res{border-left:3px solid var(--gold);padding:2px 0 2px 14px;margin:12px 0 0}.res p:last-child{margin:0}.res.ok{border-color:#7CCB92}.res.no{border-color:#F0A08A}.res b.ok{color:#7CCB92}.res b.no{color:#F0A08A}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 0}
+.ans{margin:0;border-top:1px solid var(--line);padding:16px 0}.ans blockquote{margin:0 0 10px;padding:10px 14px;background:#FFFDF8;color:#111;border-radius:8px;font-size:17px}
+.out{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.out .card{margin:0}.out h3{margin:0 0 6px;font-size:18px}.out p{font-size:15.5px;margin:0 0 8px}.out small{color:var(--silver);font-size:14px}
+.np details.faq{border-top:1px solid var(--line);padding:4px 0}.faq summary{cursor:pointer;font-weight:600;padding:12px 0;font-size:17px}.faq p{color:var(--muted)}
+.chk{list-style:none;padding:0!important}.chk label{display:flex;gap:12px;align-items:flex-start;cursor:pointer;padding:5px 0}.chk input{width:22px;height:22px;flex:none;margin:2px 0 0;accent-color:var(--gold)}
+.small{font-size:14.5px;color:var(--muted)}
+#vid .box{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;border:1px solid var(--line)}#vid iframe{width:100%;height:100%;border:0;display:block}
+@media (max-width:700px){.facts{grid-template-columns:1fr 1fr}.out{grid-template-columns:1fr}.np h2{font-size:24px}.card{padding:16px}}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to the main part</a>
+<header class="site">
+  <div class="topbar">
+    <div class="brand"><a href="index.html"><img src="logo-header-circle.png" alt="π+ home" class="logo-img"></a></div>
+    <button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 4h16M2 10h16M2 16h16"/></svg>Menu</button>
+    <nav class="primary" id="menu" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="numeracy.html" class="active">Numeracy</a>
+      <a href="junior-maths.html">Junior Maths</a>
+      <a href="senior-maths.html">Senior Maths</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="page-banner">
+  <div class="wrap">
+    <div class="eyebrow"><a href="numeracy.html">Numeracy</a></div>
+    <h1>About the numeracy paper</h1>
+    <p>What’s in it, how it’s marked, and how to get ready. You can try some questions and mark some answers as you read.</p>
+    <p class="count" hidden></p>
+    <nav class="jump" aria-label="On this page"><a href="#try">Try a situation</a><a href="#papers">See a past paper</a><a href="#marking">How it’s marked</a><a href="#marker">Be the marker</a><a href="#topics">What comes up</a><a href="#tips">Tips</a><a href="#questions">Your questions</a></nav>
+  </div>
+</section>
+<div class="wrap"><div class="np">
+
+<section id="vid" hidden><div class="box"><button type="button" class="btn solid" style="position:absolute;inset:0;margin:auto;width:220px;height:52px">Play the video</button></div></section>
+
+<section id="facts">
+  <h2>The paper at a glance</h2>
+  <ul class="facts">
+    <li><b>10 credits</b>You need these numeracy credits for NCEA.</li>
+    <li><b>About 1 hour</b>It’s made to take 60 minutes. Your school can give you longer, in one sitting.</li>
+    <li><b>On a computer</b>Paper copies are only for special cases.</li>
+    <li><b>5 situations</b>Each has about 6 short questions. That was 30 questions in 2025.</li>
+    <li><b>Calculator: yes</b>An ordinary one is fine. Bring a ruler too.</li>
+    <li><b>Twice in 2027</b>10 to 21 May, and 6 to 17 September. Your school picks the day.</li>
+  </ul>
+  <p>It’s called <b>Numeracy, standard 32406</b>. It isn’t a test of hard algebra. The maths is about Year 8 and Year 9 level, and every question is about real life: shopping, travel, cooking, sport, work and the news. The hard part is reading carefully, choosing what to do, and explaining your thinking.</p>
+</section>
+
+<section id="try">
+  <h2>Try one situation</h2>
+  <p>This is what a situation feels like: some information, then six questions. In the real paper, nobody tells you if you’re right as you go, so here you get your marks at the end. Get a calculator. Take about 12 minutes.</p>
+  <div class="card">
+    <h3 style="margin-top:0">The candle stall</h3>
+    <p>Whetū makes candles and sells them at a market.</p>
+    <div class="sit"><div class="poster" style="--p:#2F6B57"><b class="pt1">Whetū’s candle stall</b><div><span>Hire of the stall, each market</span><b>$35</b></div><div><span>Cost to make one candle</span><b>$4</b></div><div><span>Price of one candle</span><b>$9</b></div></div></div>
+    <div class="sit"><b class="gt">Candles sold at each market</b><svg viewBox="0 0 470 256" role="img" aria-label="Bar graph. Week 1 12, Week 2 18, Week 3 15, Week 4 24, Week 5 21."><line x1="82" x2="464" y1="232.0" y2="232.0" stroke="#BBB" stroke-width=".8"/><text x="76" y="237.0" text-anchor="end">0</text><line x1="82" x2="464" y1="207.6" y2="207.6" stroke="#BBB" stroke-width=".8"/><text x="76" y="212.6" text-anchor="end">3</text><line x1="82" x2="464" y1="183.1" y2="183.1" stroke="#BBB" stroke-width=".8"/><text x="76" y="188.1" text-anchor="end">6</text><line x1="82" x2="464" y1="158.7" y2="158.7" stroke="#BBB" stroke-width=".8"/><text x="76" y="163.7" text-anchor="end">9</text><line x1="82" x2="464" y1="134.2" y2="134.2" stroke="#BBB" stroke-width=".8"/><text x="76" y="139.2" text-anchor="end">12</text><line x1="82" x2="464" y1="109.8" y2="109.8" stroke="#BBB" stroke-width=".8"/><text x="76" y="114.8" text-anchor="end">15</text><line x1="82" x2="464" y1="85.3" y2="85.3" stroke="#BBB" stroke-width=".8"/><text x="76" y="90.3" text-anchor="end">18</text><line x1="82" x2="464" y1="60.9" y2="60.9" stroke="#BBB" stroke-width=".8"/><text x="76" y="65.9" text-anchor="end">21</text><line x1="82" x2="464" y1="36.4" y2="36.4" stroke="#BBB" stroke-width=".8"/><text x="76" y="41.4" text-anchor="end">24</text><line x1="82" x2="464" y1="12.0" y2="12.0" stroke="#BBB" stroke-width=".8"/><text x="76" y="17.0" text-anchor="end">27</text><path d="M97.2 232.0 V137.22 q0 -3 3 -3 H140.2 q3 0 3 3 V232.0 Z" fill="#B07E22"/><text x="120.2" y="252.0" text-anchor="middle">Week 1</text><path d="M173.6 232.0 V88.33 q0 -3 3 -3 H216.6 q3 0 3 3 V232.0 Z" fill="#B07E22"/><text x="196.6" y="252.0" text-anchor="middle">Week 2</text><path d="M250.0 232.0 V112.78 q0 -3 3 -3 H293.0 q3 0 3 3 V232.0 Z" fill="#B07E22"/><text x="273.0" y="252.0" text-anchor="middle">Week 3</text><path d="M326.4 232.0 V39.44 q0 -3 3 -3 H369.4 q3 0 3 3 V232.0 Z" fill="#B07E22"/><text x="349.4" y="252.0" text-anchor="middle">Week 4</text><path d="M402.8 232.0 V63.89 q0 -3 3 -3 H445.8 q3 0 3 3 V232.0 Z" fill="#B07E22"/><text x="425.8" y="252.0" text-anchor="middle">Week 5</text><line x1="82" x2="464" y1="232.0" y2="232.0" stroke="#111"/><text transform="translate(14 122.0) rotate(-90)" text-anchor="middle">Number of candles</text></svg></div>
+    <form id="paper" novalidate>
+      <div class="part" id="p0"><p><b>a)</b> How many candles did Whetū sell at all five markets altogether?</p><input type="text" inputmode="decimal" autocomplete="off" aria-label="Answer to a"> candles<div class="mk"></div></div>
+      <div class="part" id="p1"><p><b>b)</b> Profit is the money left after paying all the costs. Which calculation gives Whetū’s profit in Week 1?</p><fieldset class="opts"><legend class="sr">Choose one</legend><label><input type="radio" name="p1" value="0"> <span>12 × 9 − 35</span></label><label><input type="radio" name="p1" value="1"> <span>12 × 9 − 12 × 4 − 35</span></label><label><input type="radio" name="p1" value="2"> <span>12 × 9 − 4 − 35</span></label><label><input type="radio" name="p1" value="3"> <span>(9 − 4 − 35) × 12</span></label></fieldset><div class="mk"></div></div>
+      <div class="part" id="p2"><p><b>c)</b> One candle weighs 0.35 kg. How much do all the Week 4 candles weigh?</p><input type="text" inputmode="decimal" autocomplete="off" aria-label="Answer to c"> kg<div class="mk"></div></div>
+      <div class="part" id="p3"><p><b>d)</b> Whetū wants to know the mean (average) number of candles sold at a market. What should Whetū do?</p><fieldset class="opts"><legend class="sr">Choose one</legend><label><input type="radio" name="p3" value="0"> <span>Take the smallest number away from the biggest number</span></label><label><input type="radio" name="p3" value="1"> <span>Find the number that is in the middle of the graph</span></label><label><input type="radio" name="p3" value="2"> <span>Add all five numbers, then divide by 5</span></label><label><input type="radio" name="p3" value="3"> <span>Add the smallest and biggest numbers, then divide by 5</span></label></fieldset><div class="mk"></div></div>
+      <div class="part" id="p4"><p><b>e)</b> Whetū wants a profit of at least $100 from one market. What is the smallest number of candles to sell?</p><input type="text" inputmode="decimal" autocomplete="off" aria-label="Answer to e"> candles<div class="mk"></div></div>
+      <div class="part" id="p5"><p><b>f)</b> Whetū says, “In Week 4 I sold twice as many candles as in Week 1, so I made twice as much profit.” Do you agree? Explain, using numbers.</p><textarea aria-label="Answer to f"></textarea><div class="mk"></div></div>
+      <div class="row"><button class="btn solid">Mark my answers</button><button type="button" class="btn" id="again" hidden>Start again</button></div>
+      <p class="small" role="status" id="pmsg" style="margin:10px 0 0"></p>
+    </form>
+    <div id="pres" aria-live="polite"></div>
+  </div>
+  <p class="small">This is our own practice situation. It is not from NZQA.</p>
+</section>
+
+<section id="papers">
+  <h2>See a real past paper</h2>
+  <p>NZQA makes the paper and puts old ones on its website. These links open NZQA’s own PDF files.</p>
+  <div class="card">
+    <div class="row" style="margin-top:0"><a class="btn solid" href="https://www2.nzqa.govt.nz/assets/Uploads/32406B-2-exm-2025.pdf" target="_blank" rel="noopener">2025 paper (PDF)</a><a class="btn" href="https://www2.nzqa.govt.nz/assets/Uploads/32406-event-2-week-2-schedule-2025.pdf" target="_blank" rel="noopener">Answers for that paper (PDF)</a></div>
+    <p style="margin-top:14px">Look at the paper before the answers. You’ll get more from it that way:</p>
+    <ol><li><b>Look.</b> Turn the pages for two minutes. See how each situation starts with a picture, table or graph.</li><li><b>Try.</b> Do one situation, with no help, in about 12 minutes.</li><li><b>Mark.</b> Use the answers. For the “explain” questions, check that you used numbers.</li><li><b>Fix.</b> Choose one thing you got wrong and do that lesson on our <a href="numeracy.html">Numeracy page</a>.</li><li><b>Go again.</b> Do the next situation on another day. Keep the last two for a timed practice.</li></ol>
+  </div>
+  <p>More from NZQA: <a href="https://www2.nzqa.govt.nz/assets/NCEA/LitNum/2026-exams-and-reports/Assessment-Schedule-32406-Term-2-Week-1-2026.pdf" target="_blank" rel="noopener">2026 answers (PDF)</a>, <a href="https://www2.nzqa.govt.nz/assets/NCEA/LitNum/2025-exams-and-reports/LN-Numeracy-report-2025.pdf" target="_blank" rel="noopener">what students did well and got wrong in 2025 (PDF)</a>, and <a href="https://www2.nzqa.govt.nz/assets/NCEA/Subject-pages/4-Next-years-specs/NUME-L1-spc-2027.pdf" target="_blank" rel="noopener">the rules for the 2027 paper (PDF)</a>.</p>
+</section>
+
+<section id="marking">
+  <h2>How it’s marked</h2>
+  <p>There is no score out of 30 on your results, and no Merit or Excellence. You either <b>achieve</b> it or you try again. To achieve it you need to show enough of all <b>three skills</b>. NZQA calls them outcomes.</p>
+  <div class="out">
+    <div class="card"><h3>1. Choose</h3><p>Pick the right maths for the problem.</p><p><small>Like b) and d) above: which calculation? Marked by computer.</small></p></div>
+    <div class="card"><h3>2. Do</h3><p>Work it out and get a sensible answer.</p><p><small>Like a), c) and e): type a number. Marked by computer.</small></p></div>
+    <div class="card"><h3>3. Explain</h3><p>Say what you think, and prove it with numbers.</p><p><small>Like f): type a few sentences. Marked by people.</small></p></div>
+  </div>
+  <h3>What that means for you</h3>
+  <ul>
+    <li><b>Each question is right or wrong.</b> There are no half marks. In number boxes, only your answer is marked, not your working.</li>
+    <li><b>You can’t skip a skill.</b> Getting every calculation right is not enough if you leave the “explain” questions empty.</li>
+    <li><b>The pass mark is not fixed.</b> After each assessment, a group of people looks at the questions and the results and decides how much is enough. It can change from paper to paper, because some papers are a little harder.</li>
+    <li><b>You’re not competing.</b> There is no limit on how many students can pass.</li>
+  </ul>
+  <p class="small">Sources: NZQA’s <a href="https://www2.nzqa.govt.nz/assets/NCEA/Subject-pages/4-Next-years-specs/NUME-L1-spc-2027.pdf" target="_blank" rel="noopener">2027 specification</a> and its <a href="https://www2.nzqa.govt.nz/assets/About-us/Official-releases/2024-2025/Marking-NCEA-corequisite-assessments-OC01162.pdf" target="_blank" rel="noopener">2024 letter about how these papers are marked</a>.</p>
+  <div class="card"><h3 style="margin-top:0">True or false?</h3><div id="tf"></div></div>
+</section>
+
+<section id="marker">
+  <h2>Be the marker</h2>
+  <p>A good “explain” answer has two parts: <b>what you think</b>, and <b>numbers that show why</b>. Those numbers can come from the picture, table or graph, or from your own calculation. Now you mark these students’ answers.</p>
+  <div id="mark"></div>
+  <p class="small">We wrote these questions and answers, using the way NZQA’s answer guides work. For the real paper, markers follow NZQA’s guide for each question.</p>
+</section>
+
+<section id="topics">
+  <h2>What comes up</h2>
+  <p>NZQA’s reports show which maths the papers use. Open a group to see what to practise.</p>
+  <details class="faq"><summary>Numbers, fractions and decimals</summary><p>Big numbers such as 2.4 million, rounding, putting decimals in order, and finding a fraction of an amount.</p><p>Practise: <a href="digit-value-numeracy.html">digit value</a>, <a href="write-the-number-numeracy.html">writing numbers</a>, <a href="decimals-numeracy.html">decimals</a>, <a href="bedmas-numeracy.html">order of operations</a>, <a href="fractions-what-is-a-fraction-numeracy.html">fractions</a> and <a href="fractions-of-amounts-numeracy.html">fractions of amounts</a>.</p></details>
+  <details class="faq"><summary>Money, percentages and best deals</summary><p>Discounts, comparing two phone plans or pack sizes, and price for each kilogram or hour.</p><p>Practise: <a href="bedmas-numeracy.html">order of operations</a> has phone plans and <a href="fractions-of-amounts-numeracy.html">fractions of amounts</a> has sales.</p></details>
+  <details class="faq"><summary>Time and measuring</summary><p>Timetables, 24-hour time, finishing times, areas of rectangles, volumes of boxes, and changing units such as grams to kilograms.</p><p>Watch out: 1.5 hours is 1 hour 30 minutes, not 1 hour 50 minutes.</p></details>
+  <details class="faq"><summary>Shapes, angles and maps</summary><p>Reading rulers and protractors, estimating angles, map scales, compass directions, coordinates, nets, and turning or reflecting shapes.</p></details>
+  <details class="faq"><summary>Graphs, tables and chance</summary><p>Reading bar graphs, line graphs and tables, and deciding if a claim about them is true.</p><p>Practise: every numeracy worksheet on this site has a table, graph or picture to read.</p></details>
+  <p style="margin-top:16px"><a class="btn solid" href="numeracy.html">Go to the numeracy lessons</a></p>
+</section>
+
+<section id="tips">
+  <h2>Tips</h2>
+  <h3>Mistakes that cost the most</h3>
+  <ul>
+    <li><b>Answering a different question.</b> Read the last line twice. Does it ask for the discount, or the new price?</li>
+    <li><b>Answers that can’t be true.</b> 6.25 vans, or a $4,000 lunch. Stop and ask if it makes sense.</li>
+    <li><b>Explaining without numbers.</b> “Because it’s cheaper” is not enough. Cheaper by how much?</li>
+    <li><b>Leaving blanks.</b> An empty box can’t be right. Come back to hard questions, then write your best answer.</li>
+  </ul>
+  <h3>Are you ready?</h3>
+  <ul class="chk"><li><label><input type="checkbox"> <span>I have done one whole situation from a past paper.</span></label></li><li><label><input type="checkbox"> <span>I can use my own calculator, and I know where the brackets are.</span></label></li><li><label><input type="checkbox"> <span>I can explain an answer with a number in it.</span></label></li><li><label><input type="checkbox"> <span>I know which two topics I find hardest, and I have practised them.</span></label></li><li><label><input type="checkbox"> <span>I know the day, the time and the room.</span></label></li><li><label><input type="checkbox"> <span>I have a ruler, a charged calculator and a pen.</span></label></li></ul>
+  <p class="small" id="ready" role="status">These ticks are not saved.</p>
+  <h3>On the day</h3>
+  <ul><li>There are about 12 minutes for each situation. If you’re stuck for two minutes, move on and come back.</li><li>Your school may give you clean paper for working. Use it: writing down the steps stops small mistakes.</li><li>Check your units. Did they ask for grams or kilograms? Minutes or hours?</li><li>You work on your own. Phones, notes and AI tools are not allowed.</li></ul>
+</section>
+
+<section id="questions">
+  <h2>Your questions</h2>
+  <details class="faq"><summary>What if I don’t pass?</summary><p>You can sit it again. There are two times each year, and only a pass goes on your Record of Achievement. Ask your teacher which skill to work on first.</p></details>
+  <details class="faq"><summary>When do I get my results?</summary><p>In 2026, results came out in July for the first assessment and in October for the second. Your school will tell you the dates for 2027. You see your results when you log in to NZQA’s website.</p></details>
+  <details class="faq"><summary>Is there another way to get the 10 credits?</summary><p>Until the end of 2027, credits from some other approved standards, such as many maths ones, can count instead. From 2028, you will need the numeracy standard. Ask your school which way you’re doing it.</p></details>
+  <details class="faq"><summary>I need extra help to sit an exam. What can I do?</summary><p>Talk to your school early, well before the assessment. They can tell you what help you can get.</p></details>
+  <details class="faq"><summary>Do I need to remember formulas?</summary><p>Know the everyday ones, such as the area of a rectangle (length × width) and how many minutes are in an hour.</p></details>
+  <details class="faq"><summary>English isn’t my first language. Will that matter?</summary><p>The maths is the same, but there is a lot to read. Practise reading the questions, not only the maths. In “explain” answers, short sentences are fine. You are marked on your thinking, so include your numbers.</p></details>
+</section>
+
+<section style="padding-bottom:44px"><p class="small">π+ is not part of NZQA, and NZQA has not checked this page. Dates and rules are from NZQA’s website, checked on 2 January 2027. Nothing you type on this page is saved or sent anywhere.</p></section>
+</div></div>
+</main>
+
+<footer>
+  <div class="wrap footer-row">
+    <div>© π+ free NZ maths resources · <a href="mailto:piplusnz@gmail.com">piplusnz@gmail.com</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></div>
+  </div>
+</footer>
+
+<script src="videos.js"></script>
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+// the video about the paper: put its YouTube id in videos.js as 'numeracy-paper' and this box appears
+const vid=typeof VIDEOS!=='undefined'&&VIDEOS['numeracy-paper'];
+if(vid){$('#vid').hidden=false;$('#vid button').onclick=()=>{$('#vid .box').innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${vid}?autoplay=1&rel=0" title="About the numeracy paper" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`}}
+
+// ---- one practice situation
+const num=s=>{const m=s.trim().toLowerCase().replace(/(\d)[, ](?=\d{3}(\D|$))/g,'$1').match(/^\$?\s*(\d*\.?\d+)\s*(kg|candles?|kilograms?)?\.?$/);return m?+m[1]:null};
+const P=[
+ {skill:1,ans:90,how:'12 + 18 + 15 + 24 + 21 = 90 candles.',near:{24:'That’s only Week 4.',5:'That’s the number of markets.'}},
+ {skill:0,ans:1,how:'Money in is 12 × 9. Then take away 12 lots of $4, and the $35 for the stall: 108 − 48 − 35 = $25.'},
+ {skill:1,ans:8.4,how:'Whetū sold 24 candles in Week 4. 24 × 0.35 = 8.4 kg.',near:{84:'Check the decimal point.',4.2:'That’s Week 1.',31.5:'That’s all five weeks.'}},
+ {skill:0,ans:2,how:'The mean is the total shared equally: add all five, then divide by 5. It is 90 ÷ 5 = 18 candles.'},
+ {skill:1,ans:27,how:'Each candle makes 9 − 4 = $5. Whetū needs 100 + 35 = $135, and 135 ÷ 5 = 27 candles.',near:{20:'That forgets the $35 for the stall.',15:'That forgets what it costs to make the candles.',12:'That forgets the costs.'}}];
+const SK=['Choose','Do','Explain'];
+function result(right){
+  const t=[0,0,0],n=[2,3,1];P.forEach((q,i)=>{if(right[i])t[q.skill]++});if(right[5])t[2]++;
+  const weak=SK.filter((_,i)=>t[i]<n[i]);
+  $('#pres').innerHTML=`<div class="res"><p><b>${t[0]+t[1]+t[2]} out of 6.</b> ${SK.map((s,i)=>`${s}: ${t[i]} of ${n[i]}`).join('. ')}.</p><p>${weak.length?'Look again at '+weak.join(' and ')+'. In the real paper you need enough of all three skills.':'You showed all three skills. Try a situation from the real paper next.'}</p></div>`;
+}
+const show=(i,ok,t)=>{$(`#p${i} .mk`).innerHTML=`<div class="res ${ok?'ok':'no'}"><p><b class="${ok?'ok':'no'}">${ok?'Correct.':'Not this time.'}</b> ${t}</p></div>`};
+$('#paper').onsubmit=e=>{
+  e.preventDefault();
+  const a=P.map((q,i)=>q.skill?$(`#p${i} input`).value:($(`#p${i} input:checked`)||{value:''}).value),why=$('#p5 textarea').value.trim();
+  const blank=[...a,why].map((v,i)=>v.trim()===''?'abcdef'[i]+')':'').filter(Boolean);
+  if(blank.length&&!$('#paper').dataset.sure){$('#pmsg').textContent=`You left ${blank.join(', ')} empty. Always write your best answer. To mark it anyway, press the button again.`;$('#paper').dataset.sure=1;return}
+  $('#pmsg').textContent='';
+  const right=P.map((q,i)=>{const v=q.skill?num(a[i]):a[i]===''?null:+a[i],ok=v!==null&&Math.abs(v-q.ans)<1e-9;show(i,ok,(ok?'':(q.near&&q.near[v]||'')+' ')+q.how);return ok});
+  const m=$('#p5 .mk');
+  const model='<p><b>One good answer:</b> No. In Week 1 the profit was 12 × 5 − 35 = $25. In Week 4 it was 24 × 5 − 35 = $85. That is more than three times as much, because the stall costs $35 both times.</p>';
+  if(why.length<10){m.innerHTML=`<div class="res no"><p><b class="no">Nothing to mark.</b> A marker needs to see what you think, and why.</p>${model}</div>`;right[5]=false}
+  else{
+    m.innerHTML=`<div class="res">${model}<p>Now mark your own answer. Did you say what you think <b>and</b> use numbers to show why?</p><div class="row"><button type="button" class="btn solid">Yes, both</button><button type="button" class="btn">Not yet</button></div></div>`;
+    $$('button',m).forEach((b,n)=>b.onclick=()=>{right[5]=!n;$('.row',m).outerHTML=n?'<p>Change your answer now: add the profit for each week.</p>':'<p><b class="ok">Well done.</b></p>';result(right)});
+  }
+  result(right);$('#again').hidden=false;$('#p0').scrollIntoView({block:'center'});
+};
+$('#again').onclick=()=>{const f=$('#paper');f.reset();delete f.dataset.sure;$$('.mk',f).forEach(x=>x.innerHTML='');$('#pres').innerHTML='';$('#again').hidden=true;$('#p0').scrollIntoView({block:'center'})};
+
+// ---- true or false
+const TF=[
+ ['You need 50% to pass.',0,'The pass mark is not fixed. People set it after each assessment.'],
+ ['You can pass by being great at calculations and leaving the “explain” questions empty.',0,'You need to show enough of all three skills.'],
+ ['If you don’t pass, it goes on your Record of Achievement.',0,'Only a pass is shown there.'],
+ ['In a number box, a right answer with no working is marked right.',1,'Only the answer is needed there. “Explain” boxes are different: show your numbers.'],
+ ['Only some students are allowed to pass each time.',0,'There is no limit. If everyone shows enough, everyone passes.']];
+let tfRight=0,tfDone=0;
+TF.forEach(([q,a,why])=>{const d=document.createElement('div');d.className='ans';d.innerHTML=`<p>${q}</p><div class="row" style="margin:0"><button type="button" class="btn">True</button><button type="button" class="btn">False</button></div><div aria-live="polite"></div>`;
+  $$('button',d).forEach((b,n)=>b.onclick=()=>{const ok=(n===0)===!!a;tfDone++;tfRight+=ok;$('.row',d).remove();$('[aria-live]',d).innerHTML=`<div class="res ${ok?'ok':'no'}"><p><b class="${ok?'ok':'no'}">${ok?'Right':'Not quite'}, it’s ${a?'true':'false'}.</b> ${why}${tfDone===TF.length?` You got ${tfRight} out of ${TF.length}.`:''}</p></div>`});
+  $('#tf').append(d)});
+
+// ---- be the marker
+const M=[
+ {q:'A bus ticket costs $3.60. A pass for the whole month costs $95. Ana takes the bus 30 times a month. Ana says, “The pass is cheaper for me.” Do you agree? Explain.',
+  a:[['Yes, because the pass is cheaper.',0,'It only repeats the question. There are no numbers to show why.'],
+     ['Yes. 30 tickets cost 30 × 3.60 = $108. The pass is $95, so she saves $13.',1,'It says yes, and the numbers show why.'],
+     ['30 × 3.60 = 108',0,'The calculation is right, but what does this student think? Say if you agree.'],
+     ['agree. 108 for tickets is more then 95',1,'It’s short, with a spelling mistake. That’s fine: it has an opinion and numbers.']]},
+ {q:'50 students are going on a trip. Each van holds 8 students. The teacher says, “6 vans are enough.” Do you agree? Explain.',
+  a:[['No, because there are too many students.',0,'How many is too many? Use the numbers.'],
+     ['No. 6 × 8 = 48, so 2 students can’t go.',1,'It says no, and 48 and 2 show why.'],
+     ['No. 50 ÷ 8 = 6.25, so they need 6.25 vans.',0,'You can’t hire a quarter of a van. The answer has to make sense in real life: 7 vans.'],
+     ['I disagree. 50 ÷ 8 is 6.25, and you can’t have part of a van, so they need 7.',1,'It has an opinion, a calculation, and an answer that makes sense.']]}];
+let mDone=0,mRight=0;const mAll=M.reduce((s,x)=>s+x.a.length,0);
+M.forEach((x,k)=>{const c=document.createElement('div');c.className='card';c.innerHTML=`<p><b style="color:var(--gold)">Question ${k+1}.</b> ${x.q}</p>`;
+  x.a.forEach(([t,ok,why],j)=>{const d=document.createElement('div');d.className='ans';d.innerHTML=`<p class="small" style="margin:0 0 6px">Student ${'ABCD'[j]} wrote:</p><blockquote>${t}</blockquote><div class="row" style="margin:0"><button type="button" class="btn">Enough</button><button type="button" class="btn">Not enough yet</button></div><div aria-live="polite"></div>`;
+    $$('button',d).forEach((b,n)=>b.onclick=()=>{const r=(n===0)===!!ok;mDone++;mRight+=r;$('.row',d).remove();$('[aria-live]',d).innerHTML=`<div class="res ${r?'ok':'no'}"><p><b class="${r?'ok':'no'}">${r?'Good marking.':'Look again.'}</b> ${ok?'This is enough.':'This is not enough yet.'} ${why}${mDone===mAll?` <b>You marked ${mRight} out of ${mAll} the way a marker would.</b>`:''}</p></div>`});
+    c.append(d)});
+  $('#mark').append(c)});
+
+// ---- ready list (not saved)
+const ck=$$('.chk input');ck.forEach(c=>c.onchange=()=>{const n=ck.filter(x=>x.checked).length;$('#ready').textContent=n===ck.length?'All done. You’re ready. Kia kaha!':`${n} of ${ck.length} done. These ticks are not saved.`});
+</script>
+</body>
+</html>

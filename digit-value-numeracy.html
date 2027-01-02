@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What is each digit worth?: numeracy co-req practice | π+</title>
+<meta name="description" content="Place value practice for the NCEA numeracy co-requisite: two solved examples with audio, then 15 exam-style questions with pictures, tables and graphs. Free and no sign-up.">
+<link rel="icon" href="favicon-circle.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#151416;--panel:#1E1D20;--line:#3A383D;--gold:#D9A94D;--silver:#C7CCD1;--text:#F3F1EC;--muted:#B4B0A8;--ok:#7CCB92;--no:#F0A08A}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+a{color:var(--gold)}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;padding-top:12px;padding-bottom:12px}
+header img{height:56px;width:56px;display:block}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+nav a{color:var(--silver);text-decoration:none;padding:6px 0}
+nav a:hover{color:var(--gold)}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.2;text-wrap:balance}
+h1{font-size:clamp(30px,6vw,42px);margin:28px 0 10px}
+h2{color:var(--gold);font-size:24px;margin:0 0 12px}
+.lede{color:var(--muted);margin:0 0 24px;max-width:62ch}
+.notes{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:20px;margin-bottom:28px}
+.notes ul{margin:0;padding-left:20px}
+.notes li{margin:6px 0}
+.q{border-top:1px solid var(--line);padding:26px 0}
+.q .skill{color:var(--silver);font-size:14px}
+.q p{margin:6px 0 14px;max-width:62ch}
+.q svg{display:block;width:100%;max-width:360px;height:auto;margin:0 0 16px}
+svg .s{fill:rgba(217,169,77,.2);stroke:var(--gold);stroke-width:2.5;stroke-linejoin:round}
+svg .cut{fill:var(--bg);stroke:var(--gold);stroke-width:2.5}
+svg .d{fill:none;stroke:var(--silver);stroke-width:1.5;stroke-dasharray:5 4}
+svg .dot{fill:var(--silver)}
+svg text{fill:var(--text);font:500 15px "IBM Plex Sans",system-ui,sans-serif}
+form{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+input{background:#0F0E10;color:var(--text);border:1px solid #77737C;border-radius:6px;font:inherit;padding:10px 12px;width:150px}
+button{background:var(--gold);color:#1A1408;border:0;border-radius:6px;font:600 16px "IBM Plex Sans",system-ui,sans-serif;padding:12px 20px;cursor:pointer}
+button.alt{background:none;color:var(--gold);border:1px solid var(--gold)}
+:focus-visible{outline:3px solid var(--silver);outline-offset:2px}
+.fb{margin-top:14px}
+.fb:empty{display:none}
+.fb b.ok{color:var(--ok)}.fb b.no{color:var(--no)}
+.fb ol{margin:8px 0 0;padding-left:22px}
+.fb li{margin:4px 0}
+.sum{background:var(--panel);border:1px solid var(--gold);border-radius:8px;padding:20px;margin:10px 0 40px}
+.sum table{border-collapse:collapse;width:100%}
+.sum td,.sum th{text-align:left;padding:8px 12px 8px 0;border-bottom:1px solid var(--line);font-weight:400}
+.sum td{font-variant-numeric:tabular-nums;white-space:nowrap}
+.more{margin:0 0 40px}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:15px;padding:20px 0 32px}
+:root{color-scheme:dark}
+.set{margin:36px 0 0}
+.set>h2{font-size:28px;margin:0 0 2px}
+.set>p{color:var(--muted);margin:0 0 18px}
+.q h3{font:600 19px/1.3 "IBM Plex Sans",system-ui,sans-serif;color:var(--gold);margin:0}
+.given{list-style:none;margin:0 0 16px;padding:12px 16px;border-left:3px solid var(--gold);background:var(--panel);max-width:62ch}
+.given li{margin:3px 0}
+.opts{border:0;margin:0 0 16px;padding:0;display:grid;gap:8px;max-width:520px}
+.opts label{display:flex;gap:12px;align-items:center;border:1px solid #77737C;border-radius:6px;padding:11px 14px;cursor:pointer}
+.opts label:has(:checked){border-color:var(--gold);background:rgba(217,169,77,.12)}
+.opts input{width:20px;height:20px;padding:0;margin:0;accent-color:var(--gold);flex:none}
+.tiles{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 12px}
+.tiles button{background:none;border:1px solid var(--gold);color:var(--text);min-width:76px}
+.tiles button:disabled{opacity:.4;cursor:default}
+.picked{min-height:28px;margin:0 0 14px!important;color:var(--silver)}
+.hint{margin:14px 0 0;color:var(--silver)}
+.hint p{margin:0 0 6px}
+.setsum{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:18px 20px;margin:0 0 12px}
+.setsum p{margin:0 0 12px}.setsum p:last-child{margin:0}
+.links{display:flex;flex-wrap:wrap;gap:10px 22px;margin:0 0 24px}
+
+.num{display:block;font-size:34px;font-weight:600;letter-spacing:.04em;margin-top:6px}.num u{text-decoration-color:var(--gold);text-decoration-thickness:4px;text-underline-offset:7px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.wide{max-width:1280px;margin:0 auto;padding:0 24px}
+header .wide{display:flex;align-items:center;gap:16px;padding-top:10px;padding-bottom:10px}
+header a.back{color:var(--silver);text-decoration:none}
+.page{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:48px;align-items:start}
+.vid{position:sticky;top:20px;margin-top:32px;grid-column:2;grid-row:1}
+.page main{grid-column:1;grid-row:1}
+.vid .box{position:relative;aspect-ratio:16/9;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#0F0E10}
+.vid img,.vid iframe{width:100%;height:100%;display:block;border:0;object-fit:cover}
+.vid button.go{position:absolute;inset:0;width:100%;height:100%;padding:0;background:none;border-radius:10px}
+.vid button.go::after{content:"";position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:var(--gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 5v14l11-7z' fill='%231A1408'/%3E%3C/svg%3E") 54% 50%/34px no-repeat}
+.vid p{margin:10px 0 0;color:var(--muted);font-size:15px}
+.vid b{color:var(--text)}
+.ex{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:22px;margin:0 0 20px}
+.ex h3{margin:0;font:600 16px/1.3 "IBM Plex Sans",system-ui,sans-serif;color:var(--gold)}
+.ex .ask{font-size:21px;font-weight:600;margin:4px 0 16px}
+.pv{display:flex;gap:8px;margin:0 0 18px;max-width:560px}
+.pv div{flex:1;text-align:center;min-width:0}
+.pv span{display:flex;align-items:flex-end;justify-content:center;font-size:14px;line-height:1.2;min-height:38px;color:var(--c);visibility:hidden;padding-bottom:4px}
+.pv.named span{visibility:visible}
+.pv b{display:block;border:2px solid var(--line);border-radius:8px;font:600 clamp(28px,7vw,44px)/1.5 "IBM Plex Sans",system-ui,sans-serif}
+.pv.named b{border-color:var(--c)}
+.pv.found .hit b{background:color-mix(in srgb,var(--c) 28%,transparent);box-shadow:0 0 0 2px var(--c)}
+.pv .pt{flex:none;width:18px}.pv .pt b,.pv.named .pt b{border-color:transparent}
+.pv i,.ln i{font-style:normal;color:var(--gold)}
+.ln{font-size:clamp(23px,6.6vw,34px);font-weight:600;line-height:1.55;margin:0 0 16px;white-space:nowrap}
+.ln small{font-size:15px;font-weight:400;color:var(--muted)}
+.ex ol{list-style:none;margin:0;padding:0}
+.ex li{display:flex;gap:14px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line)}
+.ex li[hidden]{display:none}
+.ex li.on{color:var(--gold)}
+.ex li span{padding-top:7px}
+.say{flex:none;width:42px;height:42px;border-radius:50%;padding:0;background:none;border:1px solid var(--gold);display:grid;place-items:center}
+.say svg{width:20px;height:20px;fill:var(--gold);display:block;margin:0;max-width:none}
+.ex .res{font-size:21px;font-weight:600;color:var(--gold);margin:12px 0 0}
+.ex .res[hidden]{display:none}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 0}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 8px}
+a.btn{display:inline-block;border:1px solid var(--gold);border-radius:6px;padding:11px 20px;font-weight:600;font-size:16px;text-decoration:none}
+.sheet{display:none}
+.who{display:flex;flex-wrap:wrap;gap:4px 18px;margin:0 0 14px;color:var(--silver)}.who b{color:var(--gold)}
+/* fractions */
+.fx{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-size:.82em;line-height:1.15;margin:0 .14em;position:relative;top:-.13em;font-variant-numeric:tabular-nums}.fx>span:first-child{border-bottom:.09em solid currentColor;padding:0 .18em .08em}.fx>span:last-child{padding:.08em .18em 0}
+.sl{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:pre}.ln .fx{font-size:.72em}.tiles button:has(.fx){min-height:58px}
+svg.fg .on,svg.fg .on2,svg.fg .off{stroke:var(--silver);stroke-width:1.5}svg.fg .on{fill:var(--gold)}svg.fg .on2{fill:#EF8A6E}svg.fg .off{fill:#0F0E10}svg.fg .ln{fill:none;stroke:var(--silver);stroke-width:2}svg.fg .pt{fill:var(--gold)}
+.ex svg.fg{display:block;width:100%;max-width:440px;height:auto;margin:0 0 16px}.opts svg.fg{width:260px;margin:0}
+/* a picture for the whole set, and "explain" questions */
+.pic{background:#FFFDF8;color:#111;border-radius:10px;padding:18px;margin:0 0 8px;max-width:640px;overflow-wrap:anywhere}
+.pic svg{display:block;width:100%;height:auto;margin:0 auto}.pic svg text{fill:#111;font:500 15px "IBM Plex Sans",system-ui,sans-serif}
+.pic svg.fg{max-width:440px}.pic svg.fg .on,.pic svg.fg .on2,.pic svg.fg .off{stroke:#111}.pic svg.fg .off{fill:#fff}.pic svg.fg .ln{stroke:#111}.pic svg.fg .pt{fill:#111}
+.pic .gt{display:block;text-align:center;margin-bottom:8px}.pic .ft{display:block;text-align:center;margin-top:8px;color:#444}
+.phones{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.phones div{display:flex;flex-direction:column;align-items:center;line-height:1.35}.phones svg{width:54px;margin-bottom:8px}.phones strong{font-size:clamp(17px,4.5vw,22px)}
+.pic table{border-collapse:collapse;width:100%;max-width:460px;margin:0 auto}.pic caption{font-weight:600;padding-bottom:6px}.pic th,.pic td{border:1px solid #999;padding:6px 14px;text-align:left}.pic td:last-child,.pic th:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.poster{max-width:400px;margin:0 auto;border:3px solid var(--p);border-radius:12px;overflow:hidden}.poster .pt1{display:block;background:var(--p);color:#fff;text-align:center;font-size:20px;padding:8px 12px}.poster div{display:flex;justify-content:space-between;gap:16px;padding:8px 16px;border-top:1px solid #DDD}.poster div b{white-space:nowrap}.poster small{display:block;padding:8px 16px;border-top:1px solid #DDD;text-align:center;font-size:15px}
+.back2{font-size:15px;display:inline-block;margin:0 0 10px}
+textarea{display:block;width:100%;max-width:62ch;min-height:104px;background:#0F0E10;color:var(--text);border:1px solid #77737C;border-radius:6px;font:inherit;padding:10px 12px}
+.model{border-left:3px solid var(--gold);background:var(--panel);padding:12px 16px;margin:10px 0;max-width:62ch}
+.self{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+@media (max-width:900px){
+ .wide{padding:0 18px}
+ .page{display:block}
+ .vid{position:sticky;top:0;z-index:5;margin:0 -18px;padding:8px 18px;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:12px;align-items:center}
+ .vid .box{width:112px;flex:none;border-radius:6px}
+ .vid button.go::after{width:34px;height:34px;margin:-17px 0 0 -17px;background-size:20px}
+ .vid p{margin:0;font-size:14px;line-height:1.35}
+ .vid.play{display:block}.vid.play .box{width:100%}.vid.play p{margin-top:6px}
+ .pv{gap:5px}.pv span{font-size:11.5px;letter-spacing:-.01em}
+ .set,#ex,#set0{scroll-margin-top:90px}
+}
+@media print{
+ :root{color-scheme:light}
+ body{background:#fff;color:#000;font-size:12pt}
+ body>*{display:none!important}
+ body>.sheet{display:block!important}
+ .sheet h1{font-size:20pt;margin:0 0 2pt;color:#000}
+ .sheet h2{font-size:14pt;color:#000;margin:14pt 0 6pt;break-after:avoid}
+ .sheet .nm{margin:0 0 6pt}
+ .sheet .pq{break-inside:avoid;margin:0 0 8pt;padding:0 0 34pt;border-bottom:1px solid #bbb}
+ .sheet .pq p{margin:0 0 4pt}
+ .sheet .num{font-size:20pt;margin:2pt 0 4pt 16pt}.sheet .num u{text-decoration-color:#000;text-decoration-thickness:2pt;text-underline-offset:4pt}
+ .sheet svg{display:block;height:auto;max-width:260px;margin:4pt 0}.sheet svg.fg .on{fill:#999}.sheet svg.fg .on2{fill:#ccc}.sheet svg.fg .off{fill:#fff}.sheet svg.fg .on,.sheet svg.fg .on2,.sheet svg.fg .off,.sheet svg.fg .ln{stroke:#000}.sheet svg.fg .pt{fill:#000}.sheet svg text{fill:#000}.sheet *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ .sheet .pic{border:1px solid #999;break-inside:avoid;max-width:150mm}.sheet .pic svg{max-width:120mm}.sheet .phones svg{width:40px}.sheet .set1{break-inside:avoid;break-after:avoid}.sheet .poster{--p:#444!important}.sheet .poster .pt1{background:none;color:#000;border-bottom:2px solid #444}
+ .sheet .key{break-before:page}
+ .sheet .key li{margin:0 0 4pt}
+ @page{size:A4;margin:16mm}
+}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<header><div class="wide"><a href="index.html"><img src="logo-header-circle.png" alt="π+ home"></a><a class="back" href="numeracy.html">Numeracy</a></div></header>
+<div class="wide page">
+<aside class="vid" id="vid" aria-label="Lesson video"><div class="box"><img src="digit-value-video.jpg" alt="Which prize would you rather win, $19 or $91?" width="640" height="360"><button type="button" class="go" aria-label="Play the video"></button></div><p><b>Stuck?</b> Watch the video again. Your answers stay on the page.</p></aside>
+<main>
+<h1>What is each digit worth?</h1>
+<p class="who"><b>Numeracy co-req questions</b> <span>Change to: <a href="digit-value-foundations.html">Foundations</a></span></p>
+<p class="lede">Get your pen, book and calculator. Go through two solved examples, then try 15 questions like the ones in the numeracy paper. Each set has a picture, table or graph to read. <a href="numeracy-paper.html">What is the paper like?</a></p>
+<div class="tools"><button type="button" class="alt" id="print">Print or save as PDF</button><a class="btn" href="digit-value-numeracy-practice.pdf">Extra practice: 12 questions (PDF)</a><a class="btn" href="digit-value-numeracy-practice-answers.pdf">Extra practice answers (PDF)</a></div>
+<section class="set" id="ex"><h2>Solved examples</h2><p>Take one step at a time. You can listen, or read along if you have no sound.</p><div id="exs"></div></section>
+<div id="sets"></div>
+<section class="sum" aria-live="polite" style="margin-top:36px"><h2>Your score</h2><div id="sum"></div></section>
+</main>
+</div>
+<footer><div class="wide">π+ free NZ maths resources. Your answers stay on this page and are not saved or sent anywhere. <a href="privacy.html">Privacy</a> · <a href="mailto:piplusnz@gmail.com">piplusnz@gmail.com</a><br>These are our own practice questions. They are not from NZQA.</div></footer>
+<div class="sheet" id="sheet"></div>
+<script src="videos.js"></script>
+<script>
+const VIDEO_ID=VIDEOS['digit-value']||'';   // YouTube ids are in videos.js
+const SETS=[{"name": "Buying a phone", "blurb": "Ana is choosing a new phone. The shop has these four.", "pic": "<div class=\"pic\"><div class=\"phones\"><div><svg viewBox=\"0 0 60 104\" width=\"54\" aria-hidden=\"true\"><rect x=\"2\" y=\"2\" width=\"56\" height=\"100\" rx=\"9\" fill=\"#222\" stroke=\"#111\"/><rect x=\"6\" y=\"9\" width=\"48\" height=\"84\" rx=\"4\" fill=\"#7FA65A\"/><rect x=\"12\" y=\"18\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><rect x=\"25\" y=\"18\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><rect x=\"38\" y=\"18\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><rect x=\"12\" y=\"32\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><rect x=\"25\" y=\"32\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><rect x=\"38\" y=\"32\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><rect x=\"12\" y=\"46\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><rect x=\"25\" y=\"46\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><rect x=\"38\" y=\"46\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><circle cx=\"30\" cy=\"80\" r=\"5\" fill=\"#fff\" opacity=\".85\"/></svg><b>Kea</b><strong>$489</strong></div><div><svg viewBox=\"0 0 60 104\" width=\"54\" aria-hidden=\"true\"><rect x=\"2\" y=\"2\" width=\"56\" height=\"100\" rx=\"9\" fill=\"#222\" stroke=\"#111\"/><rect x=\"6\" y=\"9\" width=\"48\" height=\"84\" rx=\"4\" fill=\"#3E6E8E\"/><rect x=\"12\" y=\"18\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><rect x=\"25\" y=\"18\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><rect x=\"38\" y=\"18\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><rect x=\"12\" y=\"32\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><rect x=\"25\" y=\"32\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><rect x=\"38\" y=\"32\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><rect x=\"12\" y=\"46\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><rect x=\"25\" y=\"46\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><rect x=\"38\" y=\"46\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><circle cx=\"30\" cy=\"80\" r=\"5\" fill=\"#fff\" opacity=\".85\"/></svg><b>Tui</b><strong>$849</strong></div><div><svg viewBox=\"0 0 60 104\" width=\"54\" aria-hidden=\"true\"><rect x=\"2\" y=\"2\" width=\"56\" height=\"100\" rx=\"9\" fill=\"#222\" stroke=\"#111\"/><rect x=\"6\" y=\"9\" width=\"48\" height=\"84\" rx=\"4\" fill=\"#A9744F\"/><rect x=\"12\" y=\"18\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><rect x=\"25\" y=\"18\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><rect x=\"38\" y=\"18\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><rect x=\"12\" y=\"32\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><rect x=\"25\" y=\"32\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><rect x=\"38\" y=\"32\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><rect x=\"12\" y=\"46\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><rect x=\"25\" y=\"46\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><rect x=\"38\" y=\"46\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><circle cx=\"30\" cy=\"80\" r=\"5\" fill=\"#fff\" opacity=\".85\"/></svg><b>Weka</b><strong>$1,290</strong></div><div><svg viewBox=\"0 0 60 104\" width=\"54\" aria-hidden=\"true\"><rect x=\"2\" y=\"2\" width=\"56\" height=\"100\" rx=\"9\" fill=\"#222\" stroke=\"#111\"/><rect x=\"6\" y=\"9\" width=\"48\" height=\"84\" rx=\"4\" fill=\"#5B5470\"/><rect x=\"12\" y=\"18\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><rect x=\"25\" y=\"18\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><rect x=\"38\" y=\"18\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><rect x=\"12\" y=\"32\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><rect x=\"25\" y=\"32\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><rect x=\"38\" y=\"32\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><rect x=\"12\" y=\"46\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><rect x=\"25\" y=\"46\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><rect x=\"38\" y=\"46\" width=\"10\" height=\"10\" rx=\"2.5\" fill=\"#fff\" opacity=\".85\"/><circle cx=\"30\" cy=\"80\" r=\"5\" fill=\"#fff\" opacity=\".85\"/></svg><b>Huia</b><strong>$948</strong></div></div></div>", "qs": [{"type": "choice", "text": "Which phone costs the most?", "options": ["Kea", "Tui", "Weka", "Huia"], "ans": 2, "why": ["The Kea is $489. That’s the cheapest one.", "The Tui is $849, but the Weka has a digit in the thousands place.", "", "The Huia starts with a 9, but that 9 is only worth $900. Look for a number with thousands."], "steps": ["$1,290 has a 1 in the thousands place, so it is more than $1,000.", "The other three prices have no thousands."], "final": "The Weka costs $1,290. It’s the only price over $1,000.", "hints": ["Count the digits in each price.", "What is the first digit of each price worth?"], "skill": "Comparing numbers"}, {"type": "num", "text": "Ana has saved $389. How much more money does she need to buy the Kea?", "ans": 100, "steps": ["The Kea costs $489.", "$489 and $389 have the same tens and ones.", "Only the hundreds are different: 4 hundreds − 3 hundreds = 1 hundred."], "final": "$489 − $389 = $100", "traps": [[1, "The hundreds digit goes up by 1. What is 1 hundred worth?"], [10, "Look at which place is different. It isn’t the tens."], [489, "That’s the whole price. Ana already has $389."], [878, "That’s both amounts added. How much more does she need?"]], "hints": ["Find the price of the Kea. Compare it with $389.", "Which place is different: hundreds, tens or ones?"], "pre": "$", "unit": "", "units": [], "skill": "Working with place value"}, {"type": "num", "text": "The shop takes $200 off the price of the Huia. What is the new price?", "ans": 748, "steps": ["The Huia costs $948. The 9 is worth 9 hundreds.", "9 hundreds − 2 hundreds = 7 hundreds.", "The 4 and the 8 stay the same."], "final": "$948 − $200 = $748", "traps": [[928, "You took off $20. $200 is 2 hundreds."], [946, "You took off $2. $200 is 2 hundreds."], [1148, "You added $200. The price goes down."], [649, "That’s $200 off the Tui. Look for the Huia."]], "hints": [], "pre": "$", "unit": "", "units": [], "skill": "Working with place value"}, {"type": "num", "text": "Ana pays for the Tui with only $100 notes. What is the smallest number of notes she needs?", "ans": 9, "steps": ["The Tui costs $849.", "8 notes make $800. That is $49 short.", "9 notes make $900. That is enough."], "final": "9 notes. She also gets some change.", "traps": [[8, "8 notes make $800. Is that enough for $849?"], [8.49, "She can’t use part of a note. How many whole notes does she need?"], [85, "That many $10 notes. The question says $100 notes."], [900, "That’s how much money she gives. How many notes is that?"]], "hints": [], "pre": "", "unit": "notes", "units": ["notes", "note"], "skill": "Does it make sense?"}, {"type": "explain", "text": "Ana says, “The Huia costs about $100 more than the Tui.”<br>Is Ana right? Explain, using the prices.", "options": ["Yes", "No"], "ans": 0, "why": ["", "Compare the two prices. How much more is $948 than $849?"], "model": "Yes. The Huia is $948 and the Tui is $849. $948 − $849 = $99, which is about $100.", "steps": ["Find both prices: $948 and $849.", "$948 − $849 = $99.", "$99 is very close to $100, so Ana is right."], "final": "Yes. The Huia is $948 and the Tui is $849. $948 − $849 = $99, which is about $100.", "hints": [], "skill": "Explaining with numbers"}]}, {"name": "Counting steps", "blurb": "Tāne’s phone counts his steps. The table shows five days.", "pic": "<div class=\"pic\"><table><caption>Tāne’s steps</caption><tr><th scope=\"col\">Day</th><th scope=\"col\">Steps</th></tr><tr><td>Monday</td><td>8,240</td></tr><tr><td>Tuesday</td><td>10,315</td></tr><tr><td>Wednesday</td><td>9,870</td></tr><tr><td>Thursday</td><td>12,050</td></tr><tr><td>Friday</td><td>7,995</td></tr></table></div>", "qs": [{"type": "choice", "text": "On which day did Tāne walk the most steps?", "options": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "ans": 3, "why": ["8,240 has no ten thousands. Look for a bigger number.", "Close. 10,315 has 1 ten thousand, but another day has more.", "The 9 in 9,870 is only worth 9,000.", "", "7,995 is the smallest number in the table."], "steps": ["Only 10,315 and 12,050 have a ten thousand.", "12 thousand is more than 10 thousand."], "final": "Thursday, with 12,050 steps.", "hints": ["Which numbers have five digits?", "For the five-digit numbers, compare the thousands."], "skill": "Reading a picture, table or graph"}, {"type": "num", "text": "Tāne’s goal is 10,000 steps a day. How many more steps did he need on Wednesday?", "ans": 130, "steps": ["On Wednesday he walked 9,870 steps.", "9,870 + 30 = 9,900, and 9,900 + 100 = 10,000.", "30 + 100 = 130"], "final": "10,000 − 9,870 = 130 steps", "traps": [[30, "30 more gets him to 9,900. Keep going to 10,000."], [1130, "That’s 1,000 too many. Check: 9,870 plus your answer should make 10,000."], [230, "That’s 100 too many. Check: 9,870 plus your answer should make 10,000."], [1760, "That’s for Monday. Look at Wednesday."], [-130, "The size is right. Give the answer as a positive number."]], "hints": ["Find Wednesday in the table.", "How many more to get from 9,870 to 9,900? And then to 10,000?"], "pre": "", "unit": "steps", "units": ["steps", "step"], "skill": "Working with place value"}, {"type": "num", "text": "On Friday night, Tāne walks 10 more steps. What number does his phone show now?", "ans": 8005, "steps": ["On Friday his phone shows 7,995.", "5 more makes 8,000.", "Another 5 makes 8,005."], "final": "7,995 + 10 = 8,005", "traps": [[7905, "That’s less than 7,995. What comes after 7,999?"], [8000, "That’s 5 more steps. He walks 10 more."], [8095, "You added 100. He walks 10 more."], [7996, "You added 1. He walks 10 more."], [8995, "You added 1,000. He walks 10 more."]], "hints": [], "pre": "", "unit": "steps", "units": ["steps", "step"], "skill": "Working with place value"}, {"type": "choice", "text": "Tāne walks about 10,000 steps a day. Which number makes sense for his steps in 30 days?", "options": ["3,000", "30,000", "300,000", "3,000,000"], "ans": 2, "why": ["That’s less than he walks in one day.", "That’s only about 3 days of steps.", "", "That’s 10 times too many. It would take about 300 days."], "steps": ["In 10 days he walks about 10 × 10,000 = 100,000 steps.", "30 days is 3 times as many: 300,000 steps."], "final": "30 × 10,000 = 300,000 steps.", "hints": [], "skill": "Does it make sense?"}, {"type": "explain", "text": "Moana walked 10,080 steps on Tuesday. She says, “I walked more than Tāne on Tuesday, because 80 is more than 15.”<br>Is Moana right? Explain, using what the digits are worth.", "options": ["Yes", "No"], "ans": 1, "why": ["Look at the hundreds place in 10,315 and in 10,080.", ""], "model": "No. Tāne walked 10,315 steps. Both numbers have 10 thousands, but his number has 3 hundreds and hers has 0 hundreds. So 10,315 is more than 10,080.", "steps": ["Tāne walked 10,315 steps and Moana walked 10,080.", "Both have 1 ten thousand and 0 thousands.", "Tāne has 3 hundreds and Moana has 0 hundreds, so Tāne walked more."], "final": "No. Tāne walked 10,315 steps. Both numbers have 10 thousands, but his number has 3 hundreds and hers has 0 hundreds. So 10,315 is more than 10,080.", "hints": [], "skill": "Explaining with numbers"}]}, {"name": "At the museum", "blurb": "A museum counts its visitors. The graph shows six months.", "pic": "<div class=\"pic\"><b class=\"gt\">Visitors to the museum each month</b><svg viewBox=\"0 0 470 256\" role=\"img\" aria-label=\"Bar graph of museum visitors. January is just under 85,000, February is about 62,000, March is about 47,000, April is just under 60,000, May is about 33,000 and June is just under 30,000.\"><line x1=\"82\" x2=\"464\" y1=\"232.0\" y2=\"232.0\" stroke=\"#A8A8A8\" stroke-width=\"0.9\"/><text x=\"76\" y=\"236.0\" text-anchor=\"end\">0</text><line x1=\"82\" x2=\"464\" y1=\"219.8\" y2=\"219.8\" stroke=\"#DDD\" stroke-width=\"0.6\"/><line x1=\"82\" x2=\"464\" y1=\"207.6\" y2=\"207.6\" stroke=\"#A8A8A8\" stroke-width=\"0.9\"/><text x=\"76\" y=\"211.6\" text-anchor=\"end\">10,000</text><line x1=\"82\" x2=\"464\" y1=\"195.3\" y2=\"195.3\" stroke=\"#DDD\" stroke-width=\"0.6\"/><line x1=\"82\" x2=\"464\" y1=\"183.1\" y2=\"183.1\" stroke=\"#A8A8A8\" stroke-width=\"0.9\"/><text x=\"76\" y=\"187.1\" text-anchor=\"end\">20,000</text><line x1=\"82\" x2=\"464\" y1=\"170.9\" y2=\"170.9\" stroke=\"#DDD\" stroke-width=\"0.6\"/><line x1=\"82\" x2=\"464\" y1=\"158.7\" y2=\"158.7\" stroke=\"#A8A8A8\" stroke-width=\"0.9\"/><text x=\"76\" y=\"162.7\" text-anchor=\"end\">30,000</text><line x1=\"82\" x2=\"464\" y1=\"146.4\" y2=\"146.4\" stroke=\"#DDD\" stroke-width=\"0.6\"/><line x1=\"82\" x2=\"464\" y1=\"134.2\" y2=\"134.2\" stroke=\"#A8A8A8\" stroke-width=\"0.9\"/><text x=\"76\" y=\"138.2\" text-anchor=\"end\">40,000</text><line x1=\"82\" x2=\"464\" y1=\"122.0\" y2=\"122.0\" stroke=\"#DDD\" stroke-width=\"0.6\"/><line x1=\"82\" x2=\"464\" y1=\"109.8\" y2=\"109.8\" stroke=\"#A8A8A8\" stroke-width=\"0.9\"/><text x=\"76\" y=\"113.8\" text-anchor=\"end\">50,000</text><line x1=\"82\" x2=\"464\" y1=\"97.6\" y2=\"97.6\" stroke=\"#DDD\" stroke-width=\"0.6\"/><line x1=\"82\" x2=\"464\" y1=\"85.3\" y2=\"85.3\" stroke=\"#A8A8A8\" stroke-width=\"0.9\"/><text x=\"76\" y=\"89.3\" text-anchor=\"end\">60,000</text><line x1=\"82\" x2=\"464\" y1=\"73.1\" y2=\"73.1\" stroke=\"#DDD\" stroke-width=\"0.6\"/><line x1=\"82\" x2=\"464\" y1=\"60.9\" y2=\"60.9\" stroke=\"#A8A8A8\" stroke-width=\"0.9\"/><text x=\"76\" y=\"64.9\" text-anchor=\"end\">70,000</text><line x1=\"82\" x2=\"464\" y1=\"48.7\" y2=\"48.7\" stroke=\"#DDD\" stroke-width=\"0.6\"/><line x1=\"82\" x2=\"464\" y1=\"36.4\" y2=\"36.4\" stroke=\"#A8A8A8\" stroke-width=\"0.9\"/><text x=\"76\" y=\"40.4\" text-anchor=\"end\">80,000</text><line x1=\"82\" x2=\"464\" y1=\"24.2\" y2=\"24.2\" stroke=\"#DDD\" stroke-width=\"0.6\"/><line x1=\"82\" x2=\"464\" y1=\"12.0\" y2=\"12.0\" stroke=\"#A8A8A8\" stroke-width=\"0.9\"/><text x=\"76\" y=\"16.0\" text-anchor=\"end\">90,000</text><path d=\"M94 232.0 V29.18 Q94 26.18 97 26.18 H131 Q134 26.18 134 29.18 V232.0 Z\" fill=\"#B07E22\"/><text x=\"114\" y=\"252.0\" text-anchor=\"middle\">Jan</text><path d=\"M156 232.0 V83.69 Q156 80.69 159 80.69 H193 Q196 80.69 196 83.69 V232.0 Z\" fill=\"#B07E22\"/><text x=\"176\" y=\"252.0\" text-anchor=\"middle\">Feb</text><path d=\"M218 232.0 V119.38 Q218 116.38 221 116.38 H255 Q258 116.38 258 119.38 V232.0 Z\" fill=\"#B07E22\"/><text x=\"238\" y=\"252.0\" text-anchor=\"middle\">Mar</text><path d=\"M280 232.0 V91.76 Q280 88.76 283 88.76 H317 Q320 88.76 320 91.76 V232.0 Z\" fill=\"#B07E22\"/><text x=\"300\" y=\"252.0\" text-anchor=\"middle\">Apr</text><path d=\"M342 232.0 V154.94 Q342 151.94 345 151.94 H379 Q382 151.94 382 154.94 V232.0 Z\" fill=\"#B07E22\"/><text x=\"362\" y=\"252.0\" text-anchor=\"middle\">May</text><path d=\"M404 232.0 V162.16 Q404 159.16 407 159.16 H441 Q444 159.16 444 162.16 V232.0 Z\" fill=\"#B07E22\"/><text x=\"424\" y=\"252.0\" text-anchor=\"middle\">Jun</text><line x1=\"82\" x2=\"464\" y1=\"232.0\" y2=\"232.0\" stroke=\"#111\"/><text transform=\"translate(14 122.0) rotate(-90)\" text-anchor=\"middle\">Number of visitors</text></svg></div>", "qs": [{"type": "choice", "text": "In one month, exactly 58,600 people came. Which month was it?", "options": ["January", "February", "March", "April", "May"], "ans": 3, "why": ["January’s bar goes past 80,000.", "Close. February’s bar goes past 60,000, but 58,600 is less than 60,000.", "March’s bar is below 50,000.", "", "May’s bar is below 40,000."], "steps": ["58,600 is a bit less than 60,000.", "April’s bar stops just under the 60,000 line."], "final": "April. Its bar stops just under 60,000.", "hints": ["Which two labels on the graph is 58,600 between?", "Is 58,600 closer to 50,000 or 60,000?"], "skill": "Reading a picture, table or graph"}, {"type": "num", "text": "Exactly 61,900 people came in February. The museum wanted 70,000. How many more visitors did it need?", "ans": 8100, "steps": ["61,900 + 100 = 62,000", "62,000 + 8,000 = 70,000", "100 + 8,000 = 8,100"], "final": "70,000 − 61,900 = 8,100 visitors", "traps": [[9100, "That’s 1,000 too many. Check: 61,900 plus your answer should make 70,000."], [8900, "Check the hundreds: 61,900 plus your answer should make 70,000."], [810, "That’s one place too small. Check: 61,900 plus your answer should make 70,000."], [81000, "That’s one place too big. Check: 61,900 plus your answer should make 70,000."], [100, "That gets you to 62,000. Keep going to 70,000."], [131900, "That’s both numbers added. How many more did it need?"]], "hints": ["Start at 61,900. How many more to get to 62,000?", "Now go from 62,000 to 70,000."], "pre": "", "unit": "visitors", "units": ["visitors", "visitor", "people"], "skill": "Working with place value"}, {"type": "num", "text": "Exactly 32,750 people came in May. A report leaves out the zero and says 3,275. How many visitors are missing from the report?", "ans": 29475, "steps": ["The real number is 32,750. The report says 3,275.", "32,750 − 3,275 = 29,475"], "final": "32,750 − 3,275 = 29,475 visitors", "traps": [[0, "The zero holds a place. Without it, every other digit is worth 10 times less."], [10, "32,750 is 10 times bigger. The question asks how many are missing."], [36025, "That’s both numbers added. How many are missing?"], [3275, "That’s the number in the report. How many are missing?"]], "hints": [], "pre": "", "unit": "visitors", "units": ["visitors", "visitor", "people"], "skill": "Does it make sense?"}, {"type": "choice", "text": "Which number makes sense for the total visitors in all six months?", "options": ["31,455", "84,200", "314,550", "3,145,500"], "ans": 2, "why": ["February alone had more than that.", "That’s about the same as January alone.", "", "That’s about 500,000 a month. The graph only goes up to 90,000."], "steps": ["Read the bars to the nearest 10,000: 80,000 + 60,000 + 50,000 + 60,000 + 30,000 + 30,000.", "That makes about 310,000.", "314,550 is close to that."], "final": "314,550. The six bars add up to about 310,000.", "hints": [], "skill": "Does it make sense?"}, {"type": "explain", "text": "A news headline says, “January had ten times as many visitors as June.”<br>Is the headline right? Explain, using numbers from the graph.", "options": ["Yes", "No"], "ans": 1, "why": ["Read the bar for June. What is ten times that number?", ""], "model": "No. June had about 30,000 visitors, and ten times that is 300,000. January only had about 84,000, which is nearly three times as many as June.", "steps": ["June had about 30,000 visitors.", "10 × 30,000 = 300,000", "January had about 84,000. That is much less than 300,000."], "final": "No. June had about 30,000 visitors, and ten times that is 300,000. January only had about 84,000, which is nearly three times as many as June.", "hints": [], "skill": "Explaining with numbers"}]}];
+const EXAMPLES=[{"title": "Example 1: Is the claim right?", "q": "A red motorbike has travelled 32,480 km. A blue one has travelled 8,975 km. Leo says, “The blue one has travelled further, because 8 is bigger than 3.” Is Leo right?", "steps": ["Name the places in 32,480, starting from the right: ones, tens, hundreds, thousands, ten thousands.", "Find the 3. It’s in the ten thousands place, so it’s worth 30,000. In 8,975, the 8 is worth 8,000.", "Now answer and use the numbers: No, because 30,000 is more than 8,000. The red motorbike has travelled further."], "frames": ["<div class=\"pv\"><div class=\"\" style=\"--c:#74CB92\"><span>Ten thousands</span><b>3</b></div><div class=\"\" style=\"--c:#B79AF0\"><span>Thousands</span><b>2</b></div><div class=\"\" style=\"--c:#EF8A6E\"><span>Hundreds</span><b>4</b></div><div class=\"\" style=\"--c:#E2B04E\"><span>Tens</span><b>8</b></div><div class=\"\" style=\"--c:#79C4EE\"><span>Ones</span><b>0</b></div></div>", "<div class=\"pv named\"><div class=\"\" style=\"--c:#74CB92\"><span>Ten thousands</span><b>3</b></div><div class=\"\" style=\"--c:#B79AF0\"><span>Thousands</span><b>2</b></div><div class=\"\" style=\"--c:#EF8A6E\"><span>Hundreds</span><b>4</b></div><div class=\"\" style=\"--c:#E2B04E\"><span>Tens</span><b>8</b></div><div class=\"\" style=\"--c:#79C4EE\"><span>Ones</span><b>0</b></div></div>", "<div class=\"pv named found\"><div class=\"hit\" style=\"--c:#74CB92\"><span>Ten thousands</span><b>3</b></div><div class=\"\" style=\"--c:#B79AF0\"><span>Thousands</span><b>2</b></div><div class=\"\" style=\"--c:#EF8A6E\"><span>Hundreds</span><b>4</b></div><div class=\"\" style=\"--c:#E2B04E\"><span>Tens</span><b>8</b></div><div class=\"\" style=\"--c:#79C4EE\"><span>Ones</span><b>0</b></div></div>", "<div class=\"pv named found\"><div class=\"hit\" style=\"--c:#74CB92\"><span>Ten thousands</span><b>3</b></div><div class=\"\" style=\"--c:#B79AF0\"><span>Thousands</span><b>2</b></div><div class=\"\" style=\"--c:#EF8A6E\"><span>Hundreds</span><b>4</b></div><div class=\"\" style=\"--c:#E2B04E\"><span>Tens</span><b>8</b></div><div class=\"\" style=\"--c:#79C4EE\"><span>Ones</span><b>0</b></div></div>"], "res": "No. The 3 is worth 30,000, but the 8 is only worth 8,000."}, {"title": "Example 2: Find the new price", "q": "A TV costs $1,365. The shop takes $200 off. What is the new price?", "steps": ["Name the places in 1,365, starting from the right: ones, tens, hundreds, thousands.", "$200 is 2 hundreds. Find the hundreds place. It has a 3.", "3 hundreds take away 2 hundreds leaves 1 hundred. The other digits stay the same. So the new price is $1,165."], "frames": ["<div class=\"pv\"><div class=\"\" style=\"--c:#B79AF0\"><span>Thousands</span><b>1</b></div><div class=\"\" style=\"--c:#EF8A6E\"><span>Hundreds</span><b>3</b></div><div class=\"\" style=\"--c:#E2B04E\"><span>Tens</span><b>6</b></div><div class=\"\" style=\"--c:#79C4EE\"><span>Ones</span><b>5</b></div></div>", "<div class=\"pv named\"><div class=\"\" style=\"--c:#B79AF0\"><span>Thousands</span><b>1</b></div><div class=\"\" style=\"--c:#EF8A6E\"><span>Hundreds</span><b>3</b></div><div class=\"\" style=\"--c:#E2B04E\"><span>Tens</span><b>6</b></div><div class=\"\" style=\"--c:#79C4EE\"><span>Ones</span><b>5</b></div></div>", "<div class=\"pv named found\"><div class=\"\" style=\"--c:#B79AF0\"><span>Thousands</span><b>1</b></div><div class=\"hit\" style=\"--c:#EF8A6E\"><span>Hundreds</span><b>3</b></div><div class=\"\" style=\"--c:#E2B04E\"><span>Tens</span><b>6</b></div><div class=\"\" style=\"--c:#79C4EE\"><span>Ones</span><b>5</b></div></div>", "<div class=\"pv named found\"><div class=\"\" style=\"--c:#B79AF0\"><span>Thousands</span><b>1</b></div><div class=\"hit\" style=\"--c:#EF8A6E\"><span>Hundreds</span><b>1</b></div><div class=\"\" style=\"--c:#E2B04E\"><span>Tens</span><b>6</b></div><div class=\"\" style=\"--c:#79C4EE\"><span>Ones</span><b>5</b></div></div>"], "res": "$1,365 − $200 = $1,165"}];
+// Reads "44", "0.42 g", "1,200", "900 000", "$6", "3/5". Returns {n, unit} or null.
+function parse(s){
+  s=s.trim().toLowerCase().replace(/−/g,'-').replace(/(\d)[, ](?=\d{3}(\D|$))/g,'$1').replace(/^[$=]\s*/,'');
+  const m=s.match(/^(-?\d*\.?\d+|-?\d+\.)(?:\s*\/\s*(\d+\.?\d*))?\s*(.*)$/);
+  if(!m) return null;
+  const n=m[2]?parseFloat(m[1])/parseFloat(m[2]):parseFloat(m[1]);
+  return isFinite(n)?{n,unit:m[3].replace(/[\s.]/g,'')}:null;
+}
+// Fractions: reads "3/4", "1 3/4", "-1 3/4", "2" and "3/4 km". Returns {v, w, n, d, unit}, where w is the whole number in front, or null.
+function parseFrac(s){
+  const m=s.trim().toLowerCase().replace(/[−–]/g,'-').replace(/⁄/g,'/').replace(/^=\s*/,'').match(/^(-)?\s*(?:(\d+)(?:\s+|\s*(?:and|&|\+)\s*))?(\d+)\s*\/\s*(\d+)\s*([^\d]*)$|^(-)?\s*(\d+)\s*([^\d.\/,]*)$/);
+  if(!m) return null;
+  const u=(m[5]||m[8]||'').replace(/[\s.]/g,'');
+  if(m[7]) return {v:(m[6]?-1:1)*m[7],w:+m[7],n:0,d:1,unit:u};
+  if(+m[4]===0) return null;
+  return {v:(m[1]?-1:1)*(+(m[2]||0)+m[3]/m[4]),w:m[2]?+m[2]:null,n:+m[3],d:+m[4],unit:u};
+}
+const gcd=(a,b)=>b?gcd(b,a%b):a;
+const near=(a,b)=>Math.abs(a-b)<=1e-9*Math.max(1,Math.abs(b));
+const first={};   // question number -> right on the first try?
+const all=SETS.flatMap(s=>s.qs), root=document.getElementById('sets');
+const steps=q=>'<ol>'+q.steps.map(s=>`<li>${s}</li>`).join('')+'</ol>';
+function advice(right,k){
+  const next=SETS[k+1];
+  if(right===5) return next?`All 5 right first time. You are ready for ${next.name}.`:'All 5 right first time. You have finished the last set.';
+  if(right>=3) return next?`Good work. Read the working for the ones you missed, then try ${next.name}.`:'Good work. Read the working for the ones you missed.';
+  return 'Go back to the solved examples, read the working for each question, then try this set again.';
+}
+function summary(){
+  const done=Object.keys(first).length,right=Object.values(first).filter(Boolean).length,el=document.getElementById('sum');
+  if(!done){el.innerHTML='<p>Answer a question and your score appears here.</p>';return}
+  let h=`<p>${right} right first time out of ${done} answered. There are ${all.length} questions.</p><table>`;
+  SETS.forEach((s,k)=>{const ids=s.qs.map((_,j)=>k*5+j).filter(i=>i in first);h+=`<tr><th scope="row">${s.name}</th><td>${ids.length?ids.filter(i=>first[i]).length+' of '+ids.length+' right':'Not started'}</td></tr>`});
+  h+='</table>';
+  if(done===all.length){
+    const weak=[...new Set(all.filter((q,i)=>!first[i]).map(q=>q.skill.toLowerCase()))];
+    h+='<p>'+(weak.length?'Work on next: '+weak.join(', ')+'.':'You got every question right first time.')+'</p>';
+  }
+  el.innerHTML=h;
+}
+function setSummary(k){
+  const ids=SETS[k].qs.map((_,j)=>k*5+j),box=document.getElementById('ss'+k);
+  if(!ids.every(i=>i in first)){box.hidden=true;return}
+  const right=ids.filter(i=>first[i]).length;
+  box.innerHTML=`<p><b>${SETS[k].name}: ${right} out of 5 right first time.</b> ${advice(right,k)}</p><p><button type="button" class="alt">Try this set again</button></p>`;
+  box.querySelector('button').onclick=()=>{ids.forEach(i=>delete first[i]);draw(k);summary();document.getElementById('set'+k).scrollIntoView()};
+  box.hidden=false;
+}
+function draw(k){
+  const s=SETS[k],sec=document.getElementById('set'+k);
+  sec.innerHTML=`<h2>${s.name}</h2><p>${s.blurb}</p>${s.pic||''}`;
+  s.qs.forEach((q,j)=>sec.append(card(q,k,k*5+j)));
+  const b=document.createElement('div');b.className='setsum';b.id='ss'+k;b.hidden=true;b.setAttribute('aria-live','polite');sec.append(b);
+}
+function card(q,k,i){
+  const el=document.createElement('section');el.className='q';
+  let ask='';
+  if(q.type==='num') ask=`${q.pre?`<span>${q.pre}</span>`:''}<input id="a${i}" aria-label="Answer to question ${i+1}" aria-describedby="p${i}" autocomplete="off">${q.unit?`<span>${q.unit}</span>`:''}`;
+  if(q.type==='frac') ask=`<input id="a${i}" aria-label="Answer to question ${i+1}. Type a fraction like 3/4${q.form==='mixed'?', or a mixed fraction like 1 3/4':''}" aria-describedby="p${i}" autocomplete="off" placeholder="${q.form==='mixed'?'like 1 3/4':'like 3/4'}">${q.unit?`<span>${q.unit}</span>`:''}`;
+  const opts=q.options?`<fieldset class="opts" aria-labelledby="p${i}">${q.options.map((o,n)=>`<label><input type="radio" name="r${i}" value="${n}"> <span>${o}</span></label>`).join('')}</fieldset>${q.type==='explain'?`<label for="t${i}">Explain why</label><textarea id="t${i}"></textarea>`:''}`:'';
+  const tiles=q.type==='order'?`<div class="tiles">${q.tiles.map(t=>`<button type="button">${t}</button>`).join('')}</div><p class="picked" aria-live="polite"></p>`:'';
+  el.innerHTML=`<h3>Question ${i+1}</h3><div class="skill">${q.skill}</div><p id="p${i}">${q.text}</p>${SETS[k].pic&&i%5?`<a class="back2" href="#set${k}">Look at the picture again</a>`:''}
+  ${q.given?`<ul class="given">${q.given.map(g=>`<li>${g}</li>`).join('')}</ul>`:''}
+  <form novalidate>${opts||tiles?`<div style="flex-basis:100%">${opts}${tiles}</div>`:''}${ask}<button>Check</button>${q.type==='order'?'<button type="button" class="alt clear">Start again</button>':''}${q.hints.length?'<button type="button" class="alt hintb">Hint</button>':''}<button type="button" class="alt show" hidden>Show the working</button></form><div class="hint" aria-live="polite"></div><div class="fb" aria-live="polite"></div>`;
+  const $=s=>el.querySelector(s),fb=$('.fb'),show=$('.show');
+  let tries=0,shown=0,pick=[];
+  if($('.hintb')) $('.hintb').onclick=e=>{
+    const p=document.createElement('p');p.innerHTML=`<b>Hint ${++shown}:</b> ${q.hints[shown-1]}`;$('.hint').append(p);
+    if(shown<q.hints.length) e.target.textContent='Another hint'; else e.target.hidden=true;
+  };
+  const drawPick=()=>{$('.picked').textContent=pick.length?'Your order: '+pick.join(', '):'Tap the numbers in order.'};
+  if(q.type==='order'){
+    drawPick();
+    el.querySelectorAll('.tiles button').forEach(b=>{if(b.querySelector('.fx'))b.setAttribute('aria-label',b.textContent)});
+    el.querySelectorAll('.tiles button').forEach(b=>b.onclick=()=>{pick.push(b.textContent);b.disabled=true;drawPick()});
+    $('.clear').onclick=()=>{pick=[];el.querySelectorAll('.tiles button').forEach(b=>b.disabled=false);drawPick();fb.textContent=''};
+  }
+  function mark(){
+    if(q.type==='order') return pick.length<q.tiles.length?{ask:'Tap all the numbers first.'}:{ok:pick.join()===q.ans.join(),msg:q.msg};
+    if(q.options){const c=$('input:checked');if(c&&q.type==='explain'&&$('textarea').value.trim().length<10)return{ask:'Write your reason in the box, using numbers.'};return c?{ok:+c.value===q.ans,msg:q.why[c.value]}:{ask:'Choose an answer first.'}}
+    if(q.type==='frac'){
+      const p=parseFrac($('input').value);
+      if(!p) return {ask:`Type a fraction with a slash, such as 3/4${q.form==='mixed'||q.form==='improper'?', or a mixed fraction with a space, such as 1 3/4':''}`};
+      if(p.unit&&p.unit!==(q.unit||'').replace(/\s/g,'').toLowerCase()) return {ask:'Type only the number, with no words after it.'};
+      if(q.range){const s=q.traps.find(t=>near(p.v,t[0]));if(p.v>q.range[0]&&p.v<q.range[1]) return {ok:true};return {ok:false,msg:s?s[1]:p.v<q.range[0]?'That one is too small.':'That one is too big.'}}
+      if(near(p.v,q.ans[0]/q.ans[1])){
+        // the right amount in the wrong form is not a mistake, so ask for the other form
+        if(q.form==='improper'&&(p.w!==null)) return {ask:'That is the right amount. Now write it as one fraction, with no whole number in front.'};
+        if(q.form==='mixed'&&p.n>=p.d) return {ask:'That is the right amount. Now write it as a mixed fraction, with the whole number in front.'};
+        if(q.form!=='any'&&gcd(p.n,p.d)>1&&p.n) return {ask:'That is the right amount. Now simplify it.'};
+        return {ok:true};
+      }
+      const t=q.traps.find(t=>near(p.v,t[0]));
+      return {ok:false,msg:t&&t[1]};
+    }
+    const p=parse($('input').value);
+    if(!p) return {ask:'Type a number, such as 12.5'};
+    if(near(p.n,q.ans)) return !p.unit||q.units.includes(p.unit)?{ok:true}:{ask:q.unit?`Your number is right, but the answer should be in ${q.unit}.`:'Type only the number, with no words after it.'};
+    const t=q.traps.find(t=>near(p.n,t[0]));
+    return {ok:false,msg:t&&t[1]};
+  }
+  $('form').onsubmit=e=>{
+    e.preventDefault();
+    const m=mark();
+    if(m.ask){fb.textContent=m.ask;return}
+    if(m.ok&&q.type==='explain'){
+      show.hidden=true;fb.innerHTML=`<b class="ok">${q.options[q.ans]} is correct.</b> Now compare your reason with this one.<p class="model">${q.model}</p><p>Your words can be different. Did you use numbers to show why?</p><div class="self"><button type="button">Yes, I did</button><button type="button" class="alt">Not yet</button></div>`;
+      fb.querySelectorAll('.self button').forEach((b,n)=>b.onclick=()=>{if(!(i in first)) first[i]=!n;fb.querySelector('.self').outerHTML=n?'<p>Add the numbers to your answer. In the exam, they show how you know.</p>':'<p><b class="ok">Well done.</b></p>';summary();setSummary(k)});
+      return}
+    if(!(i in first)) first[i]=m.ok;
+    if(m.ok){fb.innerHTML=`<b class="ok">Correct.</b> ${q.final}`;show.hidden=false}
+    else if(++tries<2){fb.innerHTML=`<b class="no">Not quite.</b> ${m.msg||''} Have another go, or look at the working.`;show.hidden=false}
+    else{fb.innerHTML=`<b class="no">Not quite.</b> ${m.msg||''} Here is the working.${steps(q)}`;show.hidden=true}
+    summary();setSummary(k);
+  };
+  show.onclick=()=>{fb.innerHTML=steps(q);show.hidden=true};
+  return el;
+}
+SETS.forEach((s,k)=>{const d=document.createElement('section');d.className='set';d.id='set'+k;root.append(d);draw(k)});
+summary();
+
+// ---- solved examples with voice
+const audio=new Audio();let run=0;
+const ICON='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 5V4L8 9H4zm12 .5a3.5 3.5 0 0 1 0 5v-5zm0-5.2v2.1a7 7 0 0 1 0 11.2v2.1a9 9 0 0 0 0-15.4z"/></svg>';
+EXAMPLES.forEach((e,x)=>{
+  const el=document.createElement('section');el.className='ex';
+  el.innerHTML=`<h3>${e.title}</h3><p class="ask">${e.q}</p>
+  <div class="fr">${e.frames[0]}</div>
+  <ol>${e.steps.map((t,i)=>`<li hidden><button type="button" class="say" aria-label="Listen to step ${i+1}">${ICON}</button><span><b>Step ${i+1}.</b> ${t}</span></li>`).join('')}</ol><p class="res" hidden>${e.res}</p>
+  <div class="ctl"><button type="button" class="next">Show step 1</button><button type="button" class="alt all">Play the whole example</button></div>`;
+  const $=q=>el.querySelector(q),li=[...el.querySelectorAll('li')],fr=$('.fr');let shown=0;
+  const reveal=k=>{while(shown<k){li[shown].hidden=false;shown++;fr.innerHTML=e.frames[shown];if(shown===3)$('.res').hidden=false}
+    $('.next').textContent=shown<3?`Show step ${shown+1}`:'Start this example again'};
+  // plays clip k (0 = the question); resolves when it ends, or straight away if sound is not available
+  const play=(k,id)=>new Promise(done=>{document.querySelectorAll('.ex li.on').forEach(l=>l.classList.remove('on'));if(k)li[k-1].classList.add('on');
+    const end=ok=>{audio.onended=audio.onerror=null;if(k)li[k-1].classList.remove('on');done(ok&&id===run)};
+    audio.onended=()=>end(true);audio.onerror=()=>end(false);audio.src=`audio/digit-value-numeracy-${x+1}-${k}.mp3`;audio.play().catch(()=>end(false))});
+  li.forEach((l,i)=>l.querySelector('button').onclick=()=>play(i+1,++run));
+  const reset=()=>{run++;audio.pause();shown=0;li.forEach(l=>{l.hidden=true;l.classList.remove('on')});fr.innerHTML=e.frames[0];$('.res').hidden=true;$('.next').textContent='Show step 1'};
+  $('.next').onclick=()=>{if(shown===3){reset();return}reveal(shown+1);play(shown,++run)};
+  $('.all').onclick=async()=>{reset();const id=++run;for(let k=0;k<4;k++){if(k)reveal(k);const ok=await play(k,id);if(id!==run)return;if(!ok){reveal(3);return}await new Promise(r=>setTimeout(r,450));if(id!==run)return}};
+  document.getElementById('exs').append(el);
+});
+// ---- video: nothing loads from YouTube until the student presses play
+const still=document.querySelector('.vid .box').innerHTML;
+const watch=()=>{
+  const v=document.getElementById('vid');run++;audio.pause();
+  if(!VIDEO_ID){v.querySelector('p').innerHTML='<b>The video is coming soon.</b>';return}
+  v.classList.add('play');v.querySelector('.box').innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${VIDEO_ID}?autoplay=1&rel=0" title="What is each digit worth?" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+  const c=document.createElement('button');c.type='button';c.className='alt';c.textContent='Close the video';const p=v.querySelector('p'),box=v.querySelector('.box'),old=[still,p.innerHTML];p.textContent='';p.append(c);
+  c.onclick=()=>{v.classList.remove('play');box.innerHTML=old[0];p.innerHTML=old[1];box.querySelector('.go').onclick=watch};
+};
+document.querySelector('.go').onclick=watch;
+// ---- printable copy: 15 questions with room for working, then an answer page
+document.getElementById('sheet').innerHTML='<h1>What is each digit worth?</h1><p class="nm">Name: ______________________________ &nbsp; Date: ______________</p>'+SETS.map((s,k)=>(s.pic?`<div class="set1"><h2>${s.name}</h2><p>${s.blurb}</p>${s.pic}</div>`:`<h2>${s.name}</h2>`)+s.qs.map((q,j)=>`<div class="pq"><p><b>${k*5+j+1}.</b> ${q.text}</p>${q.options?`<p>${q.options.join(' &nbsp;&nbsp;&nbsp; ')}</p>`:''}${q.tiles?`<p>${q.tiles.join(' &nbsp;&nbsp;&nbsp; ')}</p>`:''}${q.type==='explain'?'<br><br>':''}</div>`).join('')).join('')+'<div class="key"><h2>Answers</h2><ol>'+all.map(q=>`<li>${q.type==='order'?q.ans.join(', ')+'. ':''}${q.final}</li>`).join('')+'</ol><p>π+ free NZ maths resources: piplus.nz</p></div>';
+document.getElementById('print').onclick=()=>window.print();
+</script>
+</body>
+</html>
