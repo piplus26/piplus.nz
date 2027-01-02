@@ -4,4 +4,12 @@ const VIDEOS={
   'write-the-number':'',
   'decimals':'',
   'bedmas':'',
+  'fractions-what-is-a-fraction':'',
+  'fractions-simplest-form':'',
+  'fractions-comparing':'',
+  'fractions-mixed':'',
+  'fractions-of-amounts':'',
+  'fractions-add-subtract-same':'',
+  'fractions-add-subtract-different':'',
+  'fractions-multiply-divide':'',
 };
