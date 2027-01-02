@@ -172,12 +172,12 @@ function render(){
     card.className = 'qcard';
     card.innerHTML = `
       <div class="tag">${q.skill}</div>
-      <p class="prompt"><strong>Q${i+1}.</strong> ${q.prompt}</p>
+      <p class="prompt" id="prompt-${q.id}"><strong>Q${i+1}.</strong> ${q.prompt}</p>
       <div class="answer-row">
-        <input type="text" id="input-${q.id}" placeholder="Your answer">
-        <button onclick="submitAnswer('${q.id}')">Check</button>
+        <input type="text" id="input-${q.id}" placeholder="Your answer" aria-label="Answer to question ${i+1}" aria-describedby="prompt-${q.id}" autocomplete="off">
+        <button onclick="submitAnswer('${q.id}')" aria-label="Check question ${i+1}">Check</button>
       </div>
-      <div class="feedback" id="feedback-${q.id}"></div>
+      <div class="feedback" id="feedback-${q.id}" aria-live="polite"></div>
       <div class="steps" id="steps-${q.id}">
         <strong>Worked solution:</strong>
         <ol>${q.steps.map(s => `<li>${s}</li>`).join('')}</ol>
