@@ -1,0 +1,65 @@
+.hero{padding:48px 0; border-bottom:1px solid var(--line);}
+.hero .wrap{display:grid; grid-template-columns:1.1fr 1fr; gap:48px; align-items:center;}
+.hero h1{font-size:clamp(34px,5vw,54px); line-height:1.1; color:var(--ink); text-wrap:balance;}
+.lede{margin:18px 0 0; font-size:18px; max-width:32em; color:var(--muted);}
+.play{background:var(--panel); border:1px solid rgba(217,169,77,.5); border-radius:16px; padding:20px; outline:0;}
+.ch{margin:0 0 12px; min-height:56px;}
+.ch b{color:var(--gold);}
+.ch .btn{padding:6px 14px; margin-left:6px;}
+#pz{display:block; width:min(100%,250px); margin:0 auto; cursor:pointer; touch-action:manipulation;}
+#pz .crust{fill:#8A5A2B;}
+#pz path{fill:#3A3430; stroke:#151416; stroke-width:2.5; stroke-linejoin:round;}
+#pz g:hover path{fill:#4A423C;}
+#pz .on path,#pz .on:hover path{fill:#E9B94F;}
+#pz .on circle{fill:#C4472F;}
+.out{display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:4px 14px; font-size:25px; font-weight:600; color:var(--gold); min-height:62px; font-variant-numeric:tabular-nums;}
+.ctl{display:grid; grid-template-columns:1fr 48px 44px 48px; align-items:center; gap:6px; padding-top:10px;}
+.ctl b{text-align:center; font-size:21px;}
+.ctl button{height:46px; font-size:24px; line-height:1; border-radius:8px; border:1.5px solid var(--gold); background:none; color:var(--gold); cursor:pointer; touch-action:manipulation;}
+.ctl button:disabled{opacity:.35; cursor:default;}
+.fx{display:inline-flex; flex-direction:column; vertical-align:middle; text-align:center; font-size:.85em; line-height:1.2; margin:0 .15em; position:relative;}
+.fx>span:first-child{border-bottom:.09em solid currentColor; padding:0 .2em .06em;}
+.fx>span:last-child{padding:.06em .2em 0;}
+
+.band{padding:48px 0; border-bottom:1px solid var(--line); scroll-margin-top:0;}
+.band.alt{background:var(--panel);}
+.band h2{font-size:30px; line-height:1.2; margin-bottom:18px;}
+.msg{margin:8px 0 0; color:var(--silver);}
+#found{list-style:none; margin:6px 0 0; padding:0;}
+#found a{display:block; padding:11px 0; border-bottom:1px solid var(--line); color:var(--gold); text-decoration:underline; text-underline-offset:3px;}
+#found li{color:var(--muted);}
+#found li:not(:has(a)){padding:11px 0;}
+.tiles{display:grid; grid-template-columns:repeat(auto-fill,minmax(235px,1fr)); gap:14px;}
+.tile{display:flex; align-items:center; gap:16px; background:var(--panel); border:1px solid rgba(217,169,77,.5); border-radius:12px; padding:16px; min-height:92px;}
+.tile:hover{border-color:var(--gold); background:rgba(217,169,77,.1);}
+.tile b{display:block; font:600 19px/1.25 'Fraunces',serif; color:var(--gold);}
+.tile .n{color:var(--muted); font-size:15px;}
+
+#check{max-width:620px;}
+#check>p{margin:0 0 18px;}
+#check h3{font:600 23px/1.5 'IBM Plex Sans',sans-serif; color:var(--ink); margin:16px 0; outline:0;}
+#check h3 b{color:var(--gold);}
+#check .step{margin:0 0 6px; color:var(--silver);}
+.bar{height:6px; border-radius:3px; background:var(--line);}
+.bar i{display:block; height:100%; border-radius:3px; background:var(--gold);}
+.ans{display:grid; grid-template-columns:1fr 1fr; gap:12px;}
+.ans button{min-height:64px; font-size:20px; font-weight:600; background:var(--bg); color:var(--ink); border:1.5px solid #8A8690; border-radius:10px; cursor:pointer; padding:8px;}
+.ans button:hover:enabled{border-color:var(--gold);}
+.ans .ok{border-color:#7CCB92; background:rgba(124,203,146,.16);}
+.ans .no{border-color:#F0A08A; background:rgba(240,160,138,.14);}
+.fb p{margin:16px 0;}
+.fb .ok{color:#7CCB92;} .fb .no{color:#F0A08A;}
+.next{list-style:none; margin:0 0 18px; padding:0; display:grid; gap:10px; justify-items:start;}
+#check h3+p{margin:0 0 16px;}
+a.pillar{display:block; border-radius:12px; border-top-width:1px;}
+a.pillar:hover{border-color:var(--gold);}
+a.pillar h3{margin:0;}
+.why p{max-width:38em; font-size:18px; color:var(--muted); margin:0;}
+@media (max-width:800px){
+  .hero{padding:28px 0 32px;}
+  .hero .wrap{grid-template-columns:minmax(0,1fr); gap:28px;}
+  .band{padding:34px 0;}
+  .band h2{font-size:26px;}
+  .tiles{gap:10px;}
+  .tile{min-height:0; padding:12px 14px;}
+}
