@@ -320,7 +320,7 @@ const watch=()=>{
 };
 document.querySelector('.go').onclick=watch;
 // ---- printable copy: 15 questions with room for working, then an answer page
-document.getElementById('sheet').innerHTML='<h1>Adding and subtracting fractions: same denominator</h1><p class="nm">Name: ______________________________ &nbsp; Date: ______________</p>'+SETS.map((s,k)=>`<h2>${s.name}</h2>`+s.qs.map((q,j)=>`<div class="pq"><p><b>${k*5+j+1}.</b> ${q.text}</p>${q.options?`<p>${q.options.join(' &nbsp;&nbsp;&nbsp; ')}</p>`:''}${q.tiles?`<p>${q.tiles.join(' &nbsp;&nbsp;&nbsp; ')}</p>`:''}</div>`).join('')).join('')+'<div class="key"><h2>Answers</h2><ol>'+all.map(q=>`<li>${q.type==='order'?q.ans.join(', ')+'. ':''}${q.final}</li>`).join('')+'</ol><p>π+ free NZ maths resources: piplus26.github.io/piplus.nz</p></div>';
+document.getElementById('sheet').innerHTML='<h1>Adding and subtracting fractions: same denominator</h1><p class="nm">Name: ______________________________ &nbsp; Date: ______________</p>'+SETS.map((s,k)=>`<h2>${s.name}</h2>`+s.qs.map((q,j)=>`<div class="pq"><p><b>${k*5+j+1}.</b> ${q.text}</p>${q.options?`<p>${q.options.join(' &nbsp;&nbsp;&nbsp; ')}</p>`:''}${q.tiles?`<p>${q.tiles.join(' &nbsp;&nbsp;&nbsp; ')}</p>`:''}</div>`).join('')).join('')+'<div class="key"><h2>Answers</h2><ol>'+all.map(q=>`<li>${q.type==='order'?q.ans.join(', ')+'. ':''}${q.final}</li>`).join('')+'</ol><p>π+ free NZ maths resources: piplus.nz</p></div>';
 document.getElementById('print').onclick=()=>window.print();
 </script>
 </body>
