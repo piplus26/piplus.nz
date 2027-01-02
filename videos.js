@@ -12,4 +12,8 @@ const VIDEOS={
   'fractions-add-subtract-same':'',
   'fractions-add-subtract-different':'',
   'fractions-multiply-divide':'',
+  'fractions-multiply':'',
+  'fractions-divide':'',
+  'fractions-to-decimals':'',
+  'fractions-to-decimals-by-hand':'',
 };
